@@ -1,0 +1,3391 @@
+[gd_scene format=4 uid="uid://clj7p4sr032xx"]
+
+[ext_resource type="Script" uid="uid://tk6di8uys8qu" path="res://scripts/third_person_game.gd" id="1_glv2v"]
+[ext_resource type="Material" uid="uid://v6jpwwor12uc" path="res://xogot/modeler/grid.tres" id="2_uu6xs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uu6xs"]
+size = Vector3(1.6, 1.2, 1.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dnd5y"]
+albedo_color = Color(0.44813776, 0.82773554, 0.7268486, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gwwqv"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_r0du0"]
+_surfaces = [{
+"aabb": AABB(-117, -1.5, -57, 234, 3, 114),
+"attribute_data": PackedByteArray("AABqQwAAAAAAAAAAAABAQAAAakMAAEBAAAAAAAAAAAAAAAAAAAAAAAAAakMAAEBAAABqQwAAAAAAAAAAAABAQAAAAAAAAAAAAADkQgAAQEAAAORCAAAAAAAAAAAAAEBAAADkQgAAAAAAAAAAAABAQAAA5EIAAEBAAAAAAAAAAAAAAAAAAADkQgAAakMAAAAAAAAAAAAAAAAAAGpDAADkQgAAakMAAORCAAAAAAAAAAAAAAAAAADkQgAAakMAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAACAAEAAAABAAMABAAGAAUABAAFAAcACAAKAAkACAAJAAsADAAOAA0ADAANAA8AEAASABEAEAARABMAFAAWABUAFAAVABcA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AADqwgAAwD8AAGTCAADqQgAAwL8AAGTCAADqwgAAwL8AAGTCAADqQgAAwD8AAGTCAADqwgAAwD8AAGRCAADqQgAAwL8AAGRCAADqQgAAwD8AAGRCAADqwgAAwL8AAGRCAADqwgAAwD8AAGTCAADqwgAAwL8AAGRCAADqwgAAwD8AAGRCAADqwgAAwL8AAGTCAADqQgAAwD8AAGTCAADqQgAAwL8AAGRCAADqQgAAwL8AAGTCAADqQgAAwD8AAGRCAADqwgAAwL8AAGTCAADqQgAAwL8AAGRCAADqwgAAwL8AAGRCAADqQgAAwL8AAGTCAADqwgAAwD8AAGTCAADqQgAAwD8AAGRCAADqQgAAwD8AAGTCAADqwgAAwD8AAGRC/////wAA/z//////AAD/P/////8AAP8//////wAA/z//f/9/////P/9//3////8//3//f////z//f/9/////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/////f///AAD///9///8AAP///3///wAA////f///AAD/fwAA////P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "4DE4CB4B-97CA-4488-9C84-1BFBA0319279",
+"indices": PackedInt32Array(0, 2, 1, 0, 3, 2),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5DC50F66-40A4-41C2-BDE2-693FAB8F5B8C",
+"indices": PackedInt32Array(4, 6, 5, 4, 7, 6),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "CA1C515D-4587-4620-8323-B254DC1C6039",
+"indices": PackedInt32Array(8, 10, 9, 8, 11, 10),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C9AA0DF8-FC15-4036-8BF9-46FAE77C0CAB",
+"indices": PackedInt32Array(12, 14, 13, 12, 15, 14),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "AF222AC6-F09B-4A6B-B465-40EC83655725",
+"indices": PackedInt32Array(16, 18, 17, 16, 19, 18),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "0C6494AC-2FB0-4DCC-AE23-4C68222283CD",
+"indices": PackedInt32Array(20, 22, 21, 20, 23, 22),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["ACB172B8-3631-4ADD-9E27-AD7D2E78CE93", "93237B98-480C-497E-9C1C-7DEEE8CE22F5", "750B5D04-403F-4905-A161-E8E135EA05E0", "699CF656-F50C-408C-BA67-188CE63561E7", "4A190DFE-972F-4AA9-93D6-C39DDF5639D3", "9926E836-C933-4908-BD81-368B5EDF3E9B", "B1ED1FC0-838A-4A14-A60F-3241A2F3A50C", "441EF5C9-B548-49F1-945F-B0ED06CE3E33"],
+"positions": PackedVector3Array(-117, 1.5, -57, -117, -1.5, -57, 117, -1.5, -57, 117, 1.5, -57, -117, 1.5, 57, 117, 1.5, 57, 117, -1.5, 57, -117, -1.5, 57, -117, 1.5, -57, -117, 1.5, 57, -117, -1.5, 57, -117, -1.5, -57, 117, 1.5, -57, 117, -1.5, -57, 117, -1.5, 57, 117, 1.5, 57, -117, -1.5, -57, -117, -1.5, 57, 117, -1.5, 57, 117, -1.5, -57, -117, 1.5, -57, 117, 1.5, -57, 117, 1.5, 57, -117, 1.5, 57),
+"recordIDs": ["50C8BD37-5F5A-46E5-9734-1ECB88C25AE5", "3E5AD385-CEB2-4CAD-B75F-95F60840815D", "91938464-AC10-48E9-9658-0EFAF4B48479", "04403BD2-DE14-4A65-B04C-099CEE5AA5E0", "F7817C8F-048F-418D-B82D-9F402BBF9ECA", "3272C1D1-3760-4875-8187-F6F9649CE11E", "ACB9FD85-5035-42F0-A3FC-ED024FF20D8B", "2CC83538-748F-4093-AEF8-F2FC14FE8123", "E5417851-8F53-4F3C-A8D1-CD679881D9B9", "F3C64500-4DEE-4429-8D65-1E4CD33B6DF8", "A4E7760C-3D7A-4507-AE72-09ECE636BD15", "F99D0BC4-87D2-480F-8394-1F0566BC52C4", "32FC0404-07FB-454A-97D7-5AD6C556A1D2", "4BEE27DA-EE47-4C8C-9138-5543A3B1AC9E", "912936CA-5E66-43A9-ABAB-A88E31E3936F", "A162136E-EE85-4D8F-BE17-2B445471561B", "B756A422-AA37-461A-8BF9-547566A4E606", "F3163B4E-EAF6-4233-A1F5-79BEA2D45824", "D49BF926-E53D-43B8-83F8-F1DC448EE80F", "415C2702-B819-41D6-94CA-D39B18D621EF", "71FB45D1-E3DD-4947-A5BE-D40A9CE7751B", "7CED854F-3D2D-45A9-B34A-0631B9152D65", "31C2E82D-6EE1-4B22-A323-86DAFBC2A2C1", "2CBF0963-23C8-4162-AF36-3BD681B5F8CA"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cube",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [234.0, -3.0, 114.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 8.0, 20.0], [1.0, 11.0, 16.0], [2.0, 13.0, 19.0], [3.0, 12.0, 21.0], [4.0, 9.0, 23.0], [5.0, 15.0, 22.0], [6.0, 14.0, 18.0], [7.0, 10.0, 17.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(234, 1, 234, -2, 0, -2, 0, 1, 0, 1, 234, 1, 234, -2, 0, -2, 0, 1, 114, 1, 114, -2, 0, -2, 114, 1, 114, -2, 0, -2, 0, 1, 0, -113, 0, 1, 234, 1, 234, -113, 234, -113, 0, -113, 0, 1, 234, 1),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_cm0pq"]
+data = PackedVector3Array(-117, 1.5, -57, -117, -1.5, -57, 117, -1.5, -57, -117, 1.5, -57, 117, -1.5, -57, 117, 1.5, -57, -117, 1.5, 57, 117, 1.5, 57, 117, -1.5, 57, -117, 1.5, 57, 117, -1.5, 57, -117, -1.5, 57, -117, 1.5, -57, -117, 1.5, 57, -117, -1.5, 57, -117, 1.5, -57, -117, -1.5, 57, -117, -1.5, -57, 117, 1.5, -57, 117, -1.5, -57, 117, -1.5, 57, 117, 1.5, -57, 117, -1.5, 57, 117, 1.5, 57, -117, -1.5, -57, -117, -1.5, 57, 117, -1.5, 57, -117, -1.5, -57, 117, -1.5, 57, 117, -1.5, -57, -117, 1.5, -57, 117, 1.5, -57, 117, 1.5, 57, -117, 1.5, -57, 117, 1.5, 57, -117, 1.5, 57)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_fos0i"]
+_surfaces = [{
+"aabb": AABB(-2.5, -1.5, -4, 5, 3, 8),
+"attribute_data": PackedByteArray("AACgQAAAQEAAAKBAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAAABAQAAAoEAAAEBAAACgQAAAAAAAAAAAAAAAAAAAAAAAAEBAAAAAQQAAQEAAAABBAAAAAAAAAAAAAAAAAAAAQQAAQEAAAABBAAAAAAAAAAAAAAAAAAAAAAAAQEAAAKBAAAAAQQAAoEAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAAAABBAACgQAAAAEEAAKBAAAAAAAAAAAAAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAgwAAAwL8AAIDAAAAgwAAAwD8AAIDAAAAgQAAAwD8AAIDAAAAgQAAAwL8AAIDAAAAgwAAAwL8AAIBAAAAgQAAAwL8AAIBAAAAgQAAAwD8AAIBAAAAgwAAAwD8AAIBAAAAgwAAAwL8AAIDAAAAgwAAAwL8AAIBAAAAgwAAAwD8AAIBAAAAgwAAAwD8AAIDAAAAgQAAAwL8AAIDAAAAgQAAAwD8AAIDAAAAgQAAAwD8AAIBAAAAgQAAAwL8AAIBAAAAgwAAAwD8AAIDAAAAgwAAAwD8AAIBAAAAgQAAAwD8AAIBAAAAgQAAAwD8AAIDAAAAgwAAAwL8AAIDAAAAgQAAAwL8AAIDAAAAgQAAAwL8AAIBAAAAgwAAAwL8AAIBA/////wAA/z//////AAD/P/////8AAP8//////wAA/z//f/9/////P/9//3////8//3//f////z//f/9/////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/////f///AAD///9///8AAP///3///wAA////f///AAD/f///AAD/P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "F759BDFA-98DE-48C1-8400-612AAC3CF43D",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "D93A91B5-D1A0-4C9E-90AB-906602CC1BBE",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "6574FEBB-A665-4C48-A39B-4F2F30A83144",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "8941681B-D040-4B4E-AFCF-61D391175D09",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "00BED5C0-DE1D-40D3-B3A3-A7CBE30A1645",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "54697D33-EF24-4E07-B632-F46D9FF96D68",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["CCFEF4F7-D220-413B-816B-DA127D9AF03B", "032F5444-F09A-4046-ADE3-B75A7239EE11", "C958AFA0-60F6-4E6D-B95B-3B0097B09806", "29786892-DF2A-41F1-9AD9-6BCB4E9508A2", "C2A69D81-F5D5-4E50-8D5D-0E54EECA4D5B", "9457E31C-B7FE-4B96-BD6C-83BAE5EAC569", "7CD21726-1E0F-4932-8C00-0677D3275D24", "21A7D1E2-BE9E-43FC-9216-449A67F8C9B6"],
+"positions": PackedVector3Array(-2.5, -1.5, -4, -2.5, 1.5, -4, 2.5, 1.5, -4, 2.5, -1.5, -4, -2.5, -1.5, 4, 2.5, -1.5, 4, 2.5, 1.5, 4, -2.5, 1.5, 4, -2.5, -1.5, -4, -2.5, -1.5, 4, -2.5, 1.5, 4, -2.5, 1.5, -4, 2.5, -1.5, -4, 2.5, 1.5, -4, 2.5, 1.5, 4, 2.5, -1.5, 4, -2.5, 1.5, -4, -2.5, 1.5, 4, 2.5, 1.5, 4, 2.5, 1.5, -4, -2.5, -1.5, -4, 2.5, -1.5, -4, 2.5, -1.5, 4, -2.5, -1.5, 4),
+"recordIDs": ["D4CB7108-59BE-4A9F-B575-A8307DF2DD03", "7E127EA9-F6E7-442F-9C10-856014F8DBCE", "7558A2AC-17B3-42FB-BD92-A31B67A40B66", "8EE3912B-8FD7-4D0D-8605-4006645065F8", "2AB8862D-40B2-46E3-99F9-6FFBBFC76351", "7B3CB114-837D-42CB-8DFE-5D276136311C", "30058805-9D3B-40D8-AE0C-046B38AA31FF", "D3AD445C-14E0-4C74-8500-82B6DD22F9A2", "2D871D70-1358-4686-B031-8555E097C6E1", "8E499585-791E-4CFB-A4BB-174D3B20C2B4", "AC3A8D4C-9265-43DE-B7B0-A795F56FAAA9", "DFF03FE6-418C-449C-A022-818444F3BB6E", "81AACAFE-A2DE-44F2-BCBF-D628FA4F51FE", "ADFBD3D5-EEE5-4C84-9ED2-1D2A80E885C7", "EC815768-72BB-485C-B7F9-ABC419FE1176", "235B83F9-1385-4974-AB85-583B7FA59CC8", "65E0FD65-F8FD-49B6-9C96-6A107F3EDB22", "DDF6210F-2148-4D25-AE8E-437E72FC9328", "0D10A2A5-5699-4C53-B2C5-2D6A00AC742E", "C047600D-6948-4986-BC30-93BA750A6A84", "D9E02FC0-8D20-48BA-AC84-26FBD27F1714", "36533589-0B47-48A5-8FC2-BAD37C3E2298", "A60A81BB-7C4C-4FBD-A075-14DE936401A9", "0298D080-BBE0-413A-AB8F-80278F9F677E"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cube",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [5.0, 3.0, 8.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 8.0, 20.0], [1.0, 11.0, 16.0], [2.0, 13.0, 19.0], [3.0, 12.0, 21.0], [4.0, 9.0, 23.0], [5.0, 15.0, 22.0], [6.0, 14.0, 18.0], [7.0, 10.0, 17.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(5, -2, 5, 1, 0, 1, 0, -2, 0, -2, 5, -2, 5, 1, 0, 1, 0, -2, 8, -2, 8, 1, 0, 1, 8, -2, 8, 1, 0, 1, 0, -2, 5, -7, 5, 1, 0, 1, 0, -7, 0, -7, 5, -7, 5, 1, 0, 1),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_3dxm6"]
+data = PackedVector3Array(-2.5, -1.5, -4, 2.5, 1.5, -4, -2.5, 1.5, -4, -2.5, -1.5, -4, 2.5, -1.5, -4, 2.5, 1.5, -4, -2.5, -1.5, 4, 2.5, 1.5, 4, 2.5, -1.5, 4, -2.5, -1.5, 4, -2.5, 1.5, 4, 2.5, 1.5, 4, -2.5, -1.5, -4, -2.5, 1.5, 4, -2.5, -1.5, 4, -2.5, -1.5, -4, -2.5, 1.5, -4, -2.5, 1.5, 4, 2.5, -1.5, -4, 2.5, 1.5, 4, 2.5, 1.5, -4, 2.5, -1.5, -4, 2.5, -1.5, 4, 2.5, 1.5, 4, -2.5, 1.5, -4, 2.5, 1.5, 4, -2.5, 1.5, 4, -2.5, 1.5, -4, 2.5, 1.5, -4, 2.5, 1.5, 4, -2.5, -1.5, -4, 2.5, -1.5, 4, 2.5, -1.5, -4, -2.5, -1.5, -4, -2.5, -1.5, 4, 2.5, -1.5, 4)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lgr22"]
+_surfaces = [{
+"aabb": AABB(-5, -4.5, -3.5, 10, 9, 7),
+"attribute_data": PackedByteArray("/TyNPwAAsED9PI0/AABgwABqs7sAAGDAAGqzuwAAsEAoR/Y/AACwQChH9j8AAGDA6J03PwAAYMDonTc/AACwQDyVCEAAALBAPJUIQAAAYMCwq0g/AABgwLCrSD8AALBA9o/oPwAAsED2j+g/AABgwLSRrD4AAGDAtJGsPgAAsEClnZU/AACwQKWdlT8AAGDArHfFvgAAYMCsd8W+AACwQMF3xT4AALBAwXfFPgAAYMCmnZW/AABgwKadlb8AALBArJGsvgAAsECskay+AABgwPSP6L8AAGDA9I/ovwAAsEC2q0i/AACwQLarSL8AAGDAPJUIwAAAYMA8lQjAAACwQN6dN78AALBA3p03vwAAYMAdR/a/AABgwB1H9r8AALBAAFizOwAAsEAAWLM7AABgwBc9jb8AAGDAFz2NvwAAsED+PI0/AACwQP48jT8AAGDAAG+zuwAAYMAAb7O7AACwQCJH9j8AALBAIkf2PwAAYMDSnTc/AABgwNKdNz8AALBAPZUIQAAAsEA9lQhAAABgwMirSD8AAGDAyKtIPwAAsED6j+g/AACwQPqP6D8AAGDAqJGsPgAAYMCokaw+AACwQKKdlT8AALBAop2VPwAAYMB6d8W+AABgwHp3xb4AALBA3XfFPgAAsEDdd8U+AABgwJ+dlb8AAGDAn52VvwAAsECMkay+//+vQIyRrL7+/1/A9I/ov/7/X8D0j+i///+vQLCrSL8BALBAsKtIvwIAYMA2lQjAAgBgwDaVCMABALBA6p03vwAAsEDqnTe/AABgwC5H9r8AAGDALkf2vwAAsEAAY7M7AQCwQABjszsCAGDAFD2NvwIAYMAUPY2/AQCwQAAAAAAAAIA/AACgQAAAgD9HK5hAoAinvQAAAAAAAIA/RyuYwKAIp70AAKDAAACAPwAAAAAAAIA/RyuYQKAIp71WcYFA6lOHvwAAAAAAAIA/VnGBwOpTh79HK5jAoAinvQAAAAAAAIA/VnGBQOpTh79eFzxAinDqvwAAAAAAAIA/Xhc8wIpw6r9WcYHA6lOHvwAAAAAAAIA/Xhc8QIpw6r9bxcU/YgkVwAAAAAAAAIA/W8XFv2IJFcBeFzzAinDqvwAAAAAAAIA/W8XFP2IJFcDDqco0AAAgwAAAAAAAAIA/w6nKtAAAIMBbxcW/YgkVwAAAAAAAAIA/w6nKNAAAIMBaxcW/YgkVwAAAAAAAAIA/WsXFP2IJFcDDqcq0AAAgwAAAAAAAAIA/WsXFv2IJFcBdFzzAinDqvwAAAAAAAIA/XRc8QIpw6r9axcU/YgkVwAAAAAAAAIA/XRc8wIpw6r9VcYHA7lOHvwAAAAAAAIA/VXGBQO5Th79dFzxAinDqvwAAAAAAAIA/VXGBwO5Th79FK5jAMAmnvQAAAAAAAIA/RSuYQDAJp71VcYFA7lOHvwAAAAAAAIA/RSuYwDAJp70AAKDA9/9/PwAAAAAAAIA/AACgQPf/fz9FK5hAMAmnvQAAAAAAAIA/AACgwPf/fz9HK5jARTgFQAAAAAAAAIA/RyuYQEU4BUAAAKBA9/9/PwAAAAAAAIA/RyuYwEU4BUBWcYHA96lDQAAAAAAAAIA/VnGBQPepQ0BHK5hARTgFQAAAAAAAAIA/VnGBwPepQ0BiFzzAQzh1QAAAAAAAAIA/Yhc8QEM4dUBWcYFA96lDQAAAAAAAAIA/Yhc8wEM4dUBcxcW/sYSKQAAAAAAAAIA/XMXFP7GEikBiFzxAQzh1QAAAAAAAAIA/XMXFv7GEikCp/xu2AACQQAAAAAAAAIA/qf8bNgAAkEBcxcU/sYSKQAAAAAAAAIA/qf8btgAAkEBLxcU/soSKQAAAAAAAAIA/S8XFv7KEikCp/xs2AACQQAAAAAAAAIA/S8XFP7KEikBaFzxARzh1QAAAAAAAAIA/Whc8wEc4dUBLxcW/soSKQAAAAAAAAIA/Whc8QEc4dUBScYFA/KlDQAAAAAAAAIA/UnGBwPypQ0BaFzzARzh1QAAAAAAAAIA/UnGBQPypQ0BFK5hASzgFQAAAAAAAAIA/RSuYwEs4BUBScYHA/KlDQAAAAAAAAIA/RSuYQEs4BUAAAKBAAACAPwAAAAAAAIA/AACgwAAAgD9FK5jASzgFQA=="),
+"format": 34359742487,
+"index_count": 240,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYAGAAaABkAGAAbABoAHAAeAB0AHAAfAB4AIAAiACEAIAAjACIAJAAmACUAJAAnACYAKAAqACkAKAArACoALAAuAC0ALAAvAC4AMAAyADEAMAAzADIANAA2ADUANAA3ADYAOAA6ADkAOAA7ADoAPAA+AD0APAA/AD4AQABCAEEAQABDAEIARABGAEUARABHAEYASABKAEkASABLAEoATABOAE0ATABPAE4AUABSAFEAUwBVAFQAVgBYAFcAWQBbAFoAXABeAF0AXwBhAGAAYgBkAGMAZQBnAGYAaABqAGkAawBtAGwAbgBwAG8AcQBzAHIAdAB2AHUAdwB5AHgAegB8AHsAfQB/AH4AgACCAIEAgwCFAIQAhgCIAIcAiQCLAIoAjACOAI0AjwCRAJAAkgCUAJMAlQCXAJYAmACaAJkAmwCdAJwAngCgAJ8AoQCjAKIApACmAKUApwCpAKgAqgCsAKsArQCvAK4AsACyALEAswC1ALQAtgC4ALcAuQC7ALoAvAC+AL0AvwDBAMAAwgDEAMMAxQDHAMYA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 200,
+"vertex_data": PackedByteArray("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8Kf/PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AADwpw5Y/z8AAPCnDlj/PwAA8KcOWP8/AADwpw5Y/z8AAJbAaD//PwAAlsBoP/8/AACWwGg//z8AAJbAaD//PwAAaNSWK/8/AABo1JYr/z8AAGjUliv/PwAAaNSWK/8/AAAF6PkX/z8AAAXo+Rf/PwAABej5F/8/AAAF6PkX/z8AAP7/AAD/PwAA/v8AAP8/AAD+/wAA/z8AAP7/AAD/P///BegAAAM0//8F6AAAAzT//wXoAAADNP//BegAAAM0//9o1AAANCr//2jUAAA0Kv//aNQAADQq//9o1AAANCr//5bAAABLIP//lsAAAEsg//+WwAAASyD//5bAAABLIP//8KcAAPgT///wpwAA+BP///CnAAD4E///8KcAAPgT////fwAAAAD///9/AAAAAP9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9///8AAP8//3///wAA/z//f///AAD/Pw==")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "57E2896B-2688-4CF7-B8E8-B0AE8457F4E1",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "AFD7C94D-AFB6-4723-88FB-0ABF6D788E48",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "90EC68B2-86DA-46A1-8D91-B1E44B010E83",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "50C37A84-3F8E-4703-B279-58614426CD92",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "536AE2F4-5496-46D7-8CC5-D7282D814E10",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "6306B6A7-7333-445B-A5BC-10EB10F6BA0D",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B835699A-63B0-48B6-B8F6-FBDBFB033B0A",
+"indices": PackedInt32Array(24, 25, 26, 24, 26, 27),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "D6B03526-77D0-4DE1-B8F8-C3681EA45DE2",
+"indices": PackedInt32Array(28, 29, 30, 28, 30, 31),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "70B6CE27-FB97-405D-85F0-791A54FD5456",
+"indices": PackedInt32Array(32, 33, 34, 32, 34, 35),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "F50F0DBD-1400-4572-90AE-EF015B438479",
+"indices": PackedInt32Array(36, 37, 38, 36, 38, 39),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A860B1EA-72AB-4315-9222-7EE27A89A30F",
+"indices": PackedInt32Array(40, 41, 42, 40, 42, 43),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "20610DB8-A67B-471B-9D92-805379C390ED",
+"indices": PackedInt32Array(44, 45, 46, 44, 46, 47),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "85A1C969-E62B-491D-A56E-6A86A077B8B3",
+"indices": PackedInt32Array(48, 49, 50, 48, 50, 51),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "9C79C70D-201B-471F-BE2E-59EFA92B60B8",
+"indices": PackedInt32Array(52, 53, 54, 52, 54, 55),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "141055C0-D344-4890-A358-34E249E1BA6A",
+"indices": PackedInt32Array(56, 57, 58, 56, 58, 59),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "69EABBED-D6BC-4821-98BF-F474D4763CCE",
+"indices": PackedInt32Array(60, 61, 62, 60, 62, 63),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "6FCAF56F-2D32-4E6A-AD5B-D7920ED857BE",
+"indices": PackedInt32Array(64, 65, 66, 64, 66, 67),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "2481F20C-4A77-42A4-AD99-30AABB40EACA",
+"indices": PackedInt32Array(68, 69, 70, 68, 70, 71),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C2D84F5A-EA5B-432C-AF80-AD3FFC2A14C7",
+"indices": PackedInt32Array(72, 73, 74, 72, 74, 75),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "58534D03-946C-40AF-B6C4-BE1A3270B9CB",
+"indices": PackedInt32Array(76, 77, 78, 76, 78, 79),
+"manualUV": false,
+"smoothingGroup": 1.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "DBF80631-F7B3-45BD-B087-27545B597F30",
+"indices": PackedInt32Array(80, 81, 82),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "EA599B02-7DC0-4C17-9137-D1C8B79CBE82",
+"indices": PackedInt32Array(83, 84, 85),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "0A526399-6534-4272-9145-A47C3D032998",
+"indices": PackedInt32Array(86, 87, 88),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "7095E492-FE8A-427F-84BA-2189797279C2",
+"indices": PackedInt32Array(89, 90, 91),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "41111858-6F61-49B7-A64F-5D309A0383A6",
+"indices": PackedInt32Array(92, 93, 94),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "9884248B-D313-4174-8580-370CF50BA2BA",
+"indices": PackedInt32Array(95, 96, 97),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C1205F86-9E5A-4276-AE3F-0D8882CCBBF5",
+"indices": PackedInt32Array(98, 99, 100),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "1B25FF23-92A9-4B66-BA1E-0F1DBFACF5A9",
+"indices": PackedInt32Array(101, 102, 103),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "D8306526-16B3-47B9-84F6-BE0AD7E5A420",
+"indices": PackedInt32Array(104, 105, 106),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "FD2C7892-7515-4F89-8650-928966EEC071",
+"indices": PackedInt32Array(107, 108, 109),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "EF003883-2512-4239-8A35-C682949FDB5A",
+"indices": PackedInt32Array(110, 111, 112),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "613AEF71-7B19-47C8-9D3E-75A099C4C834",
+"indices": PackedInt32Array(113, 114, 115),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "3F9F3113-CCF2-478C-8EE0-29994F23532B",
+"indices": PackedInt32Array(116, 117, 118),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5A35C911-3689-4E34-9341-11E90C16B701",
+"indices": PackedInt32Array(119, 120, 121),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E1880058-F8B5-4E7C-9B33-6962888A8E16",
+"indices": PackedInt32Array(122, 123, 124),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "4CEC812E-E368-4351-97D0-5305BF5A6649",
+"indices": PackedInt32Array(125, 126, 127),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "4944ACA8-7E58-4D92-934B-98DF489D1B5E",
+"indices": PackedInt32Array(128, 129, 130),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "7495FA52-E261-4410-8DC2-58EB1EAC8249",
+"indices": PackedInt32Array(131, 132, 133),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "8CC18FD6-8E96-4DF9-B370-E81A92C45558",
+"indices": PackedInt32Array(134, 135, 136),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "4F9BC4FF-7AC9-4FEB-9080-7A48642B1E87",
+"indices": PackedInt32Array(137, 138, 139),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "68F317B4-38C2-4D63-9907-AB3BAFE8785E",
+"indices": PackedInt32Array(140, 141, 142),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5AA190EC-2F2C-4B8F-8DC8-22C816CB6520",
+"indices": PackedInt32Array(143, 144, 145),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "52824F09-F8D7-47BC-AF22-67B5CEAA1035",
+"indices": PackedInt32Array(146, 147, 148),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "FD10BD28-40E4-4EB5-841C-21238CCED783",
+"indices": PackedInt32Array(149, 150, 151),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "F64173DE-31B4-4FD5-BD2A-61B39E987875",
+"indices": PackedInt32Array(152, 153, 154),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "86D9A521-ED83-49C1-B8B3-A7FE252CAA41",
+"indices": PackedInt32Array(155, 156, 157),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "7870D783-5896-44FF-A95C-8BB6404548F7",
+"indices": PackedInt32Array(158, 159, 160),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5DC462F1-2916-422E-8388-34615AC6B5A1",
+"indices": PackedInt32Array(161, 162, 163),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "16E8EF65-38EF-41E2-AD2C-203724996107",
+"indices": PackedInt32Array(164, 165, 166),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "69C66957-D2F0-484F-9370-09BE8C4E61F2",
+"indices": PackedInt32Array(167, 168, 169),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "EC1BB750-7759-4017-A3D1-988229477D49",
+"indices": PackedInt32Array(170, 171, 172),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "8BF821E0-D0AA-4B1E-890E-3D2AF6E464FD",
+"indices": PackedInt32Array(173, 174, 175),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "CE71BE05-591C-4569-8BB8-0F55F3A4A348",
+"indices": PackedInt32Array(176, 177, 178),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "11147447-9042-4CC9-8A57-506D17D03263",
+"indices": PackedInt32Array(179, 180, 181),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "01FCE38A-077E-40F9-B583-305BF517013B",
+"indices": PackedInt32Array(182, 183, 184),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A4C6D2B7-3012-42C9-8D3F-344E5B815545",
+"indices": PackedInt32Array(185, 186, 187),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "6C1BB644-2ABA-433E-B3EE-01EA3D3D25F4",
+"indices": PackedInt32Array(188, 189, 190),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B32F4C9E-4902-419A-8BE3-2E8CFA7210B6",
+"indices": PackedInt32Array(191, 192, 193),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A63490BE-048F-42CC-B3B4-4933937A366C",
+"indices": PackedInt32Array(194, 195, 196),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "26B27D8A-B7A8-4782-B7CF-FA300FDACD32",
+"indices": PackedInt32Array(197, 198, 199),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["02EC813A-3614-4F67-939C-C52B6E4829A7", "E122190B-9101-4E86-9673-FE1D31A6CE10", "B200F504-5835-4C40-86B9-79C7E645F175", "3A060958-689A-495D-919B-2C1AF942EF51", "5AE3E371-F108-4618-BBE6-9A774A4F0FB3", "A9871720-04B9-4FB9-8ED4-7D77B80305AE", "62E1D38C-AF3A-472C-A42F-98BA949CCAEA", "E3264850-CF77-420E-97AD-130C7AAE2E9C", "C13EB77C-95F0-471E-92EA-903746943FC5", "DC835A18-B1D7-4265-B3C6-09E9ADF1C62F", "6D7F0A97-426F-4521-85AB-53AB87AEB07F", "62E3DD51-B094-4FD7-81BC-1B0470BB4D98", "FD3E49F3-018C-4CCB-9326-188CE07330B2", "5E08B2BE-A9F8-49D4-AD6A-03C30933C6A4", "F86DC85D-88B1-4232-812F-735FA339C367", "2C905EFB-CEBB-48F3-B8E3-A739108F8FDE", "43466520-EACB-4D2D-BE85-A1097B0AAC44", "BC5EE40F-AA21-4CFB-AB3D-55DE0DA83E31", "0ABEC85A-C4D3-474E-8797-FBC9D68D8F5D", "A36A5536-EC63-4386-8D35-9DFE352A951F", "CBD6E7B4-2779-4F86-8076-81E96CF926AC", "613EBA5C-1DB6-44F9-8313-42BAC34BB4EA", "ACCF612F-4F81-48D8-AFCA-077EB1A440FF", "C55B0F5C-F97E-4C3D-94DE-9E2D45558014", "B25C2292-DC9A-4398-9D76-EFD00953F97D", "35D0DE04-C7B3-4F20-9940-DAC5CAB64EBB", "E2C59183-605B-45DE-914A-BFB476D32154", "1F3635F9-9820-4E0C-893D-865301E5BBF3", "6CA6D856-1C83-4215-A5E7-F6AA3E3F5D28", "C8F97631-A1B8-4906-878F-BF86E9BC2CAB", "2AF4C44B-42E0-4CF4-BCB6-7AA6DD1A00A0", "79F702B9-CAF6-4C3C-94C8-52FCBA1593DE", "43A5BE2B-5F0C-4E8B-9B8E-0FE2150AB245", "D1DD97F0-5E35-4127-83BA-F3DFCBCD12F6", "23B9FBCF-DFC4-4463-81A4-76065C008CC0", "B637CADD-148C-41A1-BE91-821E62572DDD", "5A0C0F71-D50F-487A-8FAF-BA9A0BA02615", "C0B68D4E-0BE5-4F25-831B-73C17261BB93", "9624E2A8-D553-499D-8AD2-B506963FF858", "2EA23496-ECCA-428B-9275-9E378995BB3E", "97C13A16-B4B0-4BC1-A7F0-B6B5BC68526F", "D4107906-9CA5-4742-9214-902428DF14D3"],
+"positions": PackedVector3Array(5, -4.5, 0, 5, 4.5, 0, 4.755283, 4.5, 1.0815594, 4.755283, -4.5, 1.0815594, 4.755283, -4.5, 1.0815594, 4.755283, 4.5, 1.0815594, 4.045085, 4.5, 2.0572484, 4.045085, -4.5, 2.0572484, 4.045085, -4.5, 2.0572484, 4.045085, 4.5, 2.0572484, 2.9389262, 4.5, 2.8315594, 2.9389262, -4.5, 2.8315594, 2.9389262, -4.5, 2.8315594, 2.9389262, 4.5, 2.8315594, 1.5450853, 4.5, 3.3286977, 1.5450853, -4.5, 3.3286977, 1.5450853, -4.5, 3.3286977, 1.5450853, 4.5, 3.3286977, 3.774895e-07, 4.5, 3.5, 3.774895e-07, -4.5, 3.5, 3.774895e-07, -4.5, 3.5, 3.774895e-07, 4.5, 3.5, -1.5450852, 4.5, 3.3286977, -1.5450852, -4.5, 3.3286977, -1.5450852, -4.5, 3.3286977, -1.5450852, 4.5, 3.3286977, -2.938926, 4.5, 2.8315594, -2.938926, -4.5, 2.8315594, -2.938926, -4.5, 2.8315594, -2.938926, 4.5, 2.8315594, -4.0450845, 4.5, 2.0572488, -4.0450845, -4.5, 2.0572488, -4.0450845, -4.5, 2.0572488, -4.0450845, 4.5, 2.0572488, -4.755282, 4.5, 1.0815605, -4.755282, -4.5, 1.0815605, -4.755282, -4.5, 1.0815605, -4.755282, 4.5, 1.0815605, -5, 4.5, 5.284853e-07, -5, -4.5, 5.284853e-07, -5, -4.5, 5.284853e-07, -5, 4.5, 5.284853e-07, -4.755283, 4.5, -1.0815594, -4.755283, -4.5, -1.0815594, -4.755283, -4.5, -1.0815594, -4.755283, 4.5, -1.0815594, -4.045085, 4.5, -2.0572488, -4.045085, -4.5, -2.0572488, -4.045085, -4.5, -2.0572488, -4.045085, 4.5, -2.0572488, -2.9389272, 4.5, -2.831559, -2.9389272, -4.5, -2.831559, -2.9389272, -4.5, -2.831559, -2.9389272, 4.5, -2.831559, -1.5450854, 4.5, -3.3286977, -1.5450854, -4.5, -3.3286977, -1.5450854, -4.5, -3.3286977, -1.5450854, 4.5, -3.3286977, -2.3245614e-06, 4.5, -3.5, -2.3245614e-06, -4.5, -3.5, -2.3245614e-06, -4.5, -3.5, -2.3245614e-06, 4.5, -3.5, 1.5450834, 4.5, -3.3286982, 1.5450834, -4.5, -3.3286982, 1.5450834, -4.5, -3.3286982, 1.5450834, 4.5, -3.3286982, 2.9389253, 4.5, -2.83156, 2.9389253, -4.5, -2.83156, 2.9389253, -4.5, -2.83156, 2.9389253, 4.5, -2.83156, 4.045083, 4.5, -2.05725, 4.045083, -4.5, -2.05725, 4.045083, -4.5, -2.05725, 4.045083, 4.5, -2.05725, 4.755282, 4.5, -1.0815609, 4.755282, -4.5, -1.0815609, 4.755282, -4.5, -1.0815609, 4.755282, 4.5, -1.0815609, 5, 4.5, 0, 5, -4.5, 0, 0, -4.5, 0, 5, -4.5, 0, 4.755283, -4.5, 1.0815594, 0, 4.5, 0, 4.755283, 4.5, 1.0815594, 5, 4.5, 0, 0, -4.5, 0, 4.755283, -4.5, 1.0815594, 4.045085, -4.5, 2.0572484, 0, 4.5, 0, 4.045085, 4.5, 2.0572484, 4.755283, 4.5, 1.0815594, 0, -4.5, 0, 4.045085, -4.5, 2.0572484, 2.9389262, -4.5, 2.8315594, 0, 4.5, 0, 2.9389262, 4.5, 2.8315594, 4.045085, 4.5, 2.0572484, 0, -4.5, 0, 2.9389262, -4.5, 2.8315594, 1.5450853, -4.5, 3.3286977, 0, 4.5, 0, 1.5450853, 4.5, 3.3286977, 2.9389262, 4.5, 2.8315594, 0, -4.5, 0, 1.5450853, -4.5, 3.3286977, 3.774895e-07, -4.5, 3.5, 0, 4.5, 0, 3.774895e-07, 4.5, 3.5, 1.5450853, 4.5, 3.3286977, 0, -4.5, 0, 3.774895e-07, -4.5, 3.5, -1.5450852, -4.5, 3.3286977, 0, 4.5, 0, -1.5450852, 4.5, 3.3286977, 3.774895e-07, 4.5, 3.5, 0, -4.5, 0, -1.5450852, -4.5, 3.3286977, -2.938926, -4.5, 2.8315594, 0, 4.5, 0, -2.938926, 4.5, 2.8315594, -1.5450852, 4.5, 3.3286977, 0, -4.5, 0, -2.938926, -4.5, 2.8315594, -4.0450845, -4.5, 2.0572488, 0, 4.5, 0, -4.0450845, 4.5, 2.0572488, -2.938926, 4.5, 2.8315594, 0, -4.5, 0, -4.0450845, -4.5, 2.0572488, -4.755282, -4.5, 1.0815605, 0, 4.5, 0, -4.755282, 4.5, 1.0815605, -4.0450845, 4.5, 2.0572488, 0, -4.5, 0, -4.755282, -4.5, 1.0815605, -5, -4.5, 5.284853e-07, 0, 4.5, 0, -5, 4.5, 5.284853e-07, -4.755282, 4.5, 1.0815605, 0, -4.5, 0, -5, -4.5, 5.284853e-07, -4.755283, -4.5, -1.0815594, 0, 4.5, 0, -4.755283, 4.5, -1.0815594, -5, 4.5, 5.284853e-07, 0, -4.5, 0, -4.755283, -4.5, -1.0815594, -4.045085, -4.5, -2.0572488, 0, 4.5, 0, -4.045085, 4.5, -2.0572488, -4.755283, 4.5, -1.0815594, 0, -4.5, 0, -4.045085, -4.5, -2.0572488, -2.9389272, -4.5, -2.831559, 0, 4.5, 0, -2.9389272, 4.5, -2.831559, -4.045085, 4.5, -2.0572488, 0, -4.5, 0, -2.9389272, -4.5, -2.831559, -1.5450854, -4.5, -3.3286977, 0, 4.5, 0, -1.5450854, 4.5, -3.3286977, -2.9389272, 4.5, -2.831559, 0, -4.5, 0, -1.5450854, -4.5, -3.3286977, -2.3245614e-06, -4.5, -3.5, 0, 4.5, 0, -2.3245614e-06, 4.5, -3.5, -1.5450854, 4.5, -3.3286977, 0, -4.5, 0, -2.3245614e-06, -4.5, -3.5, 1.5450834, -4.5, -3.3286982, 0, 4.5, 0, 1.5450834, 4.5, -3.3286982, -2.3245614e-06, 4.5, -3.5, 0, -4.5, 0, 1.5450834, -4.5, -3.3286982, 2.9389253, -4.5, -2.83156, 0, 4.5, 0, 2.9389253, 4.5, -2.83156, 1.5450834, 4.5, -3.3286982, 0, -4.5, 0, 2.9389253, -4.5, -2.83156, 4.045083, -4.5, -2.05725, 0, 4.5, 0, 4.045083, 4.5, -2.05725, 2.9389253, 4.5, -2.83156, 0, -4.5, 0, 4.045083, -4.5, -2.05725, 4.755282, -4.5, -1.0815609, 0, 4.5, 0, 4.755282, 4.5, -1.0815609, 4.045083, 4.5, -2.05725, 0, -4.5, 0, 4.755282, -4.5, -1.0815609, 5, -4.5, 0, 0, 4.5, 0, 5, 4.5, 0, 4.755282, 4.5, -1.0815609),
+"recordIDs": ["D80F4376-E47E-49C9-AC76-4FDF530A3881", "3E270572-B4EC-4C3C-BE91-FC6962AE4347", "FBF21515-B808-4FD7-A47F-61647FBB55CD", "16B70436-7590-4046-A960-ECED30652DFE", "327A1085-BAE0-4822-896F-5723FAC74C46", "362E62CF-FA17-4289-BD83-9C1A40C86EEB", "AE16280E-B19C-4295-AF3D-5973B37ECE35", "7F5286D3-4E69-4DC4-8116-B51D83428FF8", "EFBD9892-F0CA-4025-B97D-913CBC5DCA8A", "FBBA6AE7-0FBE-41E4-A9AF-EE8F93D3D9DD", "0269B8ED-EFB3-42D1-B32A-4C7B5071ACBF", "45A71153-A5C4-469A-815B-6A5CB9AD2C7E", "DDCB63D3-7DC0-4052-9223-116FF9DAD39E", "AC116D8F-C3CE-4D0D-BA79-7220A0FAE974", "1E2F487B-16BB-43DF-B00C-222A730F5B6C", "0112273C-B139-4D9A-8970-8BAEE601472C", "E11140E1-6BBE-4A61-8EF0-D428FDFBFB6B", "B5CF820F-DDD3-4AFB-9500-ADB0577A4324", "2E666B59-FE45-4A41-84AE-541B4479B5CE", "F510063A-0E0C-4261-85CD-44E06D6CD3CA", "EA8296EF-1506-4BF8-B58A-19A9C73232AA", "8A6B48FA-5EDE-4C99-B560-81D745BA81AB", "022CB2BE-80DC-47DF-A158-8C01E10F07EF", "AE5CFCC0-88DA-4DFF-BBD3-BE93A6E3B9C1", "959DF191-45DB-4849-9580-F61623AB2D5A", "18D9CC37-12F0-46B2-979D-BBFE531A6F13", "C94164C1-5AF2-4A90-878C-2E6C7A16114E", "54D2C8A6-8A81-46C7-8D42-04BF6D5D2714", "CFA75D79-0AE8-4670-9247-FBCC13C2269D", "24FC53B2-9E68-488F-9631-F809E7A00384", "5769EA12-29E0-4D7A-BF12-DC6B9C1E5B49", "D9A4EF66-F2E9-46EA-9230-79275EF647F5", "57DF0656-B06A-4E78-8788-0AA713578BE7", "CCAF05C6-3B29-4E3A-9C45-EF6A6490292A", "E1A82401-696C-437D-8180-E152580B83EB", "29C4E885-6AA2-4C42-B2EE-7DD8DDF076B1", "D49CD156-8734-4C6F-90A2-C285F8517C61", "F24A1F2E-2D7E-4542-AC0B-B2CA051E6CE9", "C20A8719-61D5-4C4C-842B-8E53EA6DC087", "D106084B-B069-45D5-9E3B-12C2FBB57D1E", "FAA3EBA3-2F68-4B53-A898-6BDCE979F735", "327C2103-7D61-43FF-8C4A-5C837A55D863", "8D3E3AE0-D9E9-407F-9538-8051A3F0138F", "78F6A8A1-1009-416C-81EE-57FDB2811C7D", "A9CF6139-65C2-47EA-BAA1-EC422A1CC123", "1C6745B0-FB31-4DEA-814D-86486686AB3D", "0371D1FF-A31E-4760-A405-A542790807E8", "3870562A-2024-49F1-8B3D-1AF878579C97", "65CC389E-8BCD-4009-B755-C4890F01CB68", "F4616CD1-50ED-40A8-95DF-E14011F52D28", "D18E5EC8-68DB-4306-B8D1-BE116506D160", "94810BE7-D3B4-4790-8A6E-57094F0B34C1", "B635960F-ABA8-4E52-BA2F-38D364DFE5EC", "F32620DD-7C8E-4D5B-88A7-7D4E5A620C35", "6DA37B47-C785-439B-A845-D771BF3566C4", "80F9A4C7-1E4A-4D39-AD5D-A16FF055A245", "571032BC-B489-4F1E-9BE7-3240B0320A96", "122C58AE-5AA8-492F-994B-A18FE69A2564", "538784D2-DE4D-4806-B5A7-BB6B25D5F8DC", "D56A5840-295A-4CCB-90C5-E5E675939975", "3B8B0ED1-1A67-4FA3-8819-997FDE8F5CB1", "BCDE0536-0183-494F-A4E9-EFED07582F43", "51D097CC-7F41-403D-B039-E9F4055162A8", "B2C350A5-4ADC-44C8-BD51-1D5AB11FCF36", "453B426C-61F1-495B-8A7B-D471BC47AD51", "DC4C22F5-BD2F-492A-A10D-5F62D02C8F41", "081143B4-D68E-4E07-A3EA-B420A11151D5", "9C72A3C8-31D8-46A7-A9C9-C4B068158D32", "CE709153-B315-46C8-BC3C-274929314BEB", "F9BE6C64-88C5-470A-852C-1511A2D9758F", "85024598-653B-4636-8BD7-DBC44105077E", "B10B8389-B7F5-48C4-801D-4589BF80346D", "D4AABA04-54EE-41B1-AE58-9A2379872A9E", "A1E60C38-5CC7-4F8E-910E-C21D3F867C1D", "613C1EEF-2BF6-44A6-BCC0-5C814C0164F2", "0928F664-A30B-4399-8DF9-E95A556F7A03", "3C8DC19C-45BB-4D5E-BC09-B5E87E6AA932", "C8866267-EAC7-46E1-ABC4-B1572601F5A0", "169CF82C-CC2C-4054-B0F0-91B96C752D8D", "D72FF85A-1A75-436D-A7C0-12EE9DE89F86", "B0450F95-E1E4-4430-AA00-3C9AA661D8A6", "71E490EE-B593-4988-B399-6ACCEEA45D42", "9AC9307F-FE02-40A6-818B-CE77573BE49A", "5C7FEF47-7CC5-4072-AE97-76D64612F83C", "62F56519-074B-4491-B88C-CC7777265867", "682DA9E5-ECD6-4B48-AFF9-403F8249E8F6", "B9C79C5C-1F71-4CF9-A653-B01A90C048A9", "17ECDB6C-9C4B-460F-98E1-14AB1FEAA39C", "2F533B65-D925-4EC9-8E3F-FB06FCD9061C", "15819049-4F6A-4C8B-9296-4F3D4273FC7A", "8A7F3DB3-B314-4B5F-BF74-61BB8E81C3E2", "67126994-0EF9-4FAB-8DA4-775EABF28443", "8C9AF20D-A8B4-4E13-9D5A-BF99BA0CE63D", "A9748E93-3233-4252-BE1E-DF8D440165CE", "CF9CA7A9-5347-4D0C-A41D-24F17A19EDFE", "8FD65C67-BF8B-4AE0-A759-BB8613874788", "3E45899D-68ED-4727-B30E-F4DB79363ED1", "A7D2D726-6FAC-49D4-B3BC-DC4C05800C1F", "86E6CF88-AC64-4A69-AD43-19C869B926EA", "526C0318-F9F4-4698-A520-5DF8E2E80355", "C2747406-90B6-48CC-9351-07BD55D7BF14", "7136E0E6-1550-4F5F-B25E-3EB5DE2F06BF", "391C8AA3-541C-409A-BEA5-23AEC56FAE48", "A497BBDE-9CE9-4B18-B2E0-463A3288214A", "8D9130DD-4125-49CE-BED7-2700FCEB9A2B", "1D193892-8449-4A52-8AB6-FC3CEC92B069", "CB7CE7DC-89A9-4890-9B95-C4D50BAEE626", "9A558737-10D3-4285-BD92-4EE874A2134D", "CC510CE1-17CF-45C3-94BB-E3EF8969DF58", "17E6739B-4238-4784-ACE7-31A41741BB1F", "62D57888-59AE-47EA-83DF-DAF19ED36809", "DC5F6419-A5B9-43C2-AC47-0F88394172E0", "F0A173F1-1AD4-436E-B446-3A3CB47AC04F", "09DE7091-466E-4D85-904E-BEBDB38B5DB2", "F01F13E9-996C-48AE-9E4B-302C8572CE2B", "96520F49-A04C-45DD-94BF-76D6D9250786", "DF77D0AF-29B6-4004-A22D-9348B1865A02", "E962E5AB-AACD-4756-BD4C-29EE4A659149", "1F99A1DC-E971-4C4F-9091-109F5443F733", "34BD5F7B-725D-4CE7-9B78-C03024962A4D", "ADC7D64E-DAA9-4430-A388-51349B87419E", "50960973-B795-4B67-83F8-BB1AE0389AF4", "6312D6B4-9DCB-4CA7-960F-1B29FD3FF3AD", "380B7202-4BA9-4C7D-9BBD-37BC25627D5F", "793B7556-FD74-4AB4-ACF5-EB38BD0B304B", "5F683611-303A-4621-AC72-68E15A52A337", "796E52AB-0311-414B-AB3E-9B72A1F6B0C0", "4F3B160B-1EFF-4B01-8F0F-6DA6FDB1F74A", "8820D10C-A979-452F-B42C-498BFBA5A343", "CD435B0F-DA38-4493-8B62-34384337B342", "A5737CF5-9919-43F3-83A9-2A2E1558AA48", "97909264-6F04-4C13-A16A-5343C142829D", "5F888597-B63F-4849-8CA9-E674028DA499", "BA749C51-36A4-456F-AF35-2F71113C2364", "CE5A1E86-210A-4385-AFB4-D810DF6FE954", "8973A40A-8E0B-46E4-80F5-F970822BD0C5", "C1A11251-372C-4E80-B634-C410A49CA3AD", "444EEEC6-B12F-4FD7-A490-22B2AA57AA76", "C29A2465-A6AA-480B-9D9C-57C1B489DC5C", "E6120CAF-4B43-4256-B8C3-2342BCB35554", "416AF3BA-58F2-4636-9313-5681AF392ACF", "8A97877A-5613-405B-A735-0A6563507395", "DDB827F2-C807-4F25-99CE-5B86B5004A35", "CE435F41-88AC-4071-80AC-3EBD15243992", "A2CD6066-D149-4967-A95B-62D31C16729A", "FDE662CC-3F0E-4930-AE83-47A641FD9E3C", "52369BDC-147F-4017-A977-4DDCD91AC24B", "4F9F7206-B86E-4FF8-9F47-D2C14BAC22FA", "DA49727D-F53C-46FF-B398-C62D1A7CE862", "AE54B2E8-55AD-4794-8D23-0782D00F58F4", "689C1C8E-90FF-455F-844D-7E1D50DD0820", "3E10CB99-A5A4-43B6-BAF6-C4AEFA89FCCA", "116843A6-732F-4678-8B26-145FFCFE1289", "71818164-E838-44AF-96B8-8883F89E9340", "9DA43667-07E6-4910-AC01-2AA1AEF62735", "75BDBDA4-46EF-4013-B3D5-265553BF0A2B", "2A8CDFCA-E4B1-4A2F-BA52-7907B9A5CC09", "3A51DC4D-FEF9-4E04-84A6-CD93762195FC", "73810175-CD24-46B7-B4D6-93BD15C649D9", "F3FE653C-7214-431B-BA10-C6EE64D02275", "7FC1018B-5E77-4242-8341-4532798974D3", "D186A202-2D9A-4D63-B72F-C75D0AFFFE43", "C4887096-609E-4454-8533-EE187A078E30", "1FD46A87-6A5F-4CF4-B655-7C60079C0927", "1E77DFCE-5549-4197-BDBA-9F07273B99D3", "F9C0E5B6-F401-4206-A260-253812406696", "EC1DB4B1-D673-409D-B620-719F1912116D", "3F33C7AF-BC97-49F9-B899-269B2AC980DE", "3D2F9A83-598B-458D-A71F-6EB004C15E04", "70EBBB59-4C62-46D0-88D1-C6D04E44D53A", "A573B2A9-2118-4590-8009-8518CD80D4BA", "90E483AC-7B50-4365-B00E-F947464F4E05", "5E33C94D-0B32-444B-A3C8-679FC333B112", "3EC54379-BCE9-4786-AA28-934F1DD25DAD", "70D1B39B-9CFB-4BE9-9CC1-785B55048779", "9F6DF5F8-713A-4120-9768-BE80EC545E29", "ED90BD5A-076B-4BA2-8899-17C747A0E079", "611DE5AE-7958-4D34-A784-0D57EAE4F20A", "0CCCF138-CF28-4C0A-AFC2-2A4BD125CAD6", "BBF7AB06-CA05-47B8-99F8-A3DC30EDAC9C", "90673762-403C-4C28-86F1-1E0FE492BCDD", "94772CE1-EB09-4205-978F-A96FC12FADCE", "82454546-92E4-4293-8D53-827BB22B0C4B", "9A4BB83B-4A3E-478B-ACD9-DE63E8B72F71", "7BEDEAF8-DFD2-4CC2-8965-F09262DD8C58", "8BDD667B-6A48-4881-A389-C7217163CFE1", "95412A99-16B9-4473-BA55-449F81F00AD3", "A0630137-AE86-4314-B8B8-CD27E325DB28", "3146E031-E79C-4475-A01F-3685E0426472", "56FF6C12-6EC2-48DE-9385-6466E0BE5363", "687068C7-3B6D-47DF-B54A-29EAC644520E", "C705AA69-6B00-43ED-9E66-4E2EFD1E5BDC", "215D4E15-9428-4C9C-8F82-BB8A53534689", "E15FB9E2-E59C-49AC-93DA-5D1062573B6F", "6414AAE4-E787-4A90-A4AC-C262D2B1B2DD", "50D19A8D-07E0-4A78-B42E-1BC5A889D4B4", "4AA9746C-0D6E-4D59-AA0D-8B24635BAC89", "FCE5F52E-608A-45A1-A4FE-D14C1DE22680", "11D40B01-0051-4C81-BD69-99DCF850CEDE", "BEFA8A04-97B2-4024-A7D4-6FE0CA0CD507"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cylinder",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [10.0, 9.0, 7.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 79.0, 81.0, 196.0], [1.0, 78.0, 85.0, 198.0], [2.0, 5.0, 84.0, 91.0], [3.0, 4.0, 82.0, 87.0], [6.0, 9.0, 90.0, 97.0], [7.0, 8.0, 88.0, 93.0], [10.0, 13.0, 96.0, 103.0], [11.0, 12.0, 94.0, 99.0], [14.0, 17.0, 102.0, 109.0], [15.0, 16.0, 100.0, 105.0], [18.0, 21.0, 108.0, 115.0], [19.0, 20.0, 106.0, 111.0], [22.0, 25.0, 114.0, 121.0], [23.0, 24.0, 112.0, 117.0], [26.0, 29.0, 120.0, 127.0], [27.0, 28.0, 118.0, 123.0], [30.0, 33.0, 126.0, 133.0], [31.0, 32.0, 124.0, 129.0], [34.0, 37.0, 132.0, 139.0], [35.0, 36.0, 130.0, 135.0], [38.0, 41.0, 138.0, 145.0], [39.0, 40.0, 136.0, 141.0], [42.0, 45.0, 144.0, 151.0], [43.0, 44.0, 142.0, 147.0], [46.0, 49.0, 150.0, 157.0], [47.0, 48.0, 148.0, 153.0], [50.0, 53.0, 156.0, 163.0], [51.0, 52.0, 154.0, 159.0], [54.0, 57.0, 162.0, 169.0], [55.0, 56.0, 160.0, 165.0], [58.0, 61.0, 168.0, 175.0], [59.0, 60.0, 166.0, 171.0], [62.0, 65.0, 174.0, 181.0], [63.0, 64.0, 172.0, 177.0], [66.0, 69.0, 180.0, 187.0], [67.0, 68.0, 178.0, 183.0], [70.0, 73.0, 186.0, 193.0], [71.0, 72.0, 184.0, 189.0], [74.0, 77.0, 192.0, 199.0], [75.0, 76.0, 190.0, 195.0], [80.0, 86.0, 92.0, 98.0, 104.0, 110.0, 116.0, 122.0, 128.0, 134.0, 140.0, 146.0, 152.0, 158.0, 164.0, 170.0, 176.0, 182.0, 188.0, 194.0], [83.0, 89.0, 95.0, 101.0, 107.0, 113.0, 119.0, 125.0, 131.0, 137.0, 143.0, 149.0, 155.0, 161.0, 167.0, 173.0, 179.0, 185.0, 191.0, 197.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(1.1034237, -4.5, 1.1034237, 4.5, -0.0054752827, 4.5, -0.0054752827, -4.5, 1.9240465, -4.5, 1.9240465, 4.5, 0.7172532, 4.5, 0.7172532, -4.5, 2.1341085, -4.5, 2.1341085, 4.5, 0.78386974, 4.5, 0.78386974, -4.5, 1.8168933, -4.5, 1.8168933, 4.5, 0.33704913, 4.5, 0.33704913, -4.5, 1.1688734, -4.5, 1.1688734, 4.5, -0.38567865, 4.5, -0.38567865, -4.5, 0.38567927, -4.5, 0.38567927, 4.5, -1.1688735, 4.5, -1.1688735, -4.5, -0.3370489, -4.5, -0.3370489, 4.5, -1.8168931, 4.5, -1.8168931, -4.5, -0.7838701, -4.5, -0.7838701, 4.5, -2.1341085, 4.5, -2.1341085, -4.5, -0.7172526, -4.5, -0.7172526, 4.5, -1.9240452, 4.5, -1.9240452, -4.5, 0.005473137, -4.5, 0.005473137, 4.5, -1.1034268, 4.5, -1.1034268, -4.5, 1.1034238, -4.5, 1.1034238, 4.5, -0.0054758787, 4.5, -0.0054758787, -4.5, 1.9240458, -4.5, 1.9240458, 4.5, 0.7172519, 4.5, 0.7172519, -4.5, 2.1341088, -4.5, 2.1341088, 4.5, 0.7838712, 4.5, 0.7838712, -4.5, 1.8168938, -4.5, 1.8168938, 4.5, 0.33704877, 4.5, 0.33704877, -4.5, 1.1688731, -4.5, 1.1688731, 4.5, -0.38567716, 4.5, -0.38567716, -4.5, 0.3856801, -4.5, 0.3856801, 4.5, -1.1688727, 4.5, -1.1688727, -4.5, -0.33704793, -4.4999995, -0.33704793, 4.4999995, -1.8168931, 4.4999995, -1.8168931, -4.4999995, -0.78386974, -4.5000005, -0.78386974, 4.5000005, -2.134107, 4.5000005, -2.134107, -4.5000005, -0.7172533, -4.5, -0.7172533, 4.5, -1.9240472, 4.5, -1.9240472, -4.5, 0.005474448, -4.5000005, 0.005474448, 4.5000005, -1.1034265, 4.5000005, -1.1034265, -4.5000005, 0, 0, 5, 0, 4.755283, 1.0815594, 0, 0, -4.755283, 1.0815594, -5, 0, 0, 0, 4.755283, 1.0815594, 4.045085, 2.0572484, 0, 0, -4.045085, 2.0572484, -4.755283, 1.0815594, 0, 0, 4.045085, 2.0572484, 2.9389262, 2.8315594, 0, 0, -2.9389262, 2.8315594, -4.045085, 2.0572484, 0, 0, 2.9389262, 2.8315594, 1.5450853, 3.3286977, 0, 0, -1.5450853, 3.3286977, -2.9389262, 2.8315594, 0, 0, 1.5450853, 3.3286977, 3.774895e-07, 3.5, 0, 0, -3.774895e-07, 3.5, -1.5450853, 3.3286977, 0, 0, 3.774895e-07, 3.5, -1.5450852, 3.3286977, 0, 0, 1.5450852, 3.3286977, -3.774895e-07, 3.5, 0, 0, -1.5450852, 3.3286977, -2.938926, 2.8315594, 0, 0, 2.938926, 2.8315594, 1.5450852, 3.3286977, 0, 0, -2.938926, 2.8315594, -4.0450845, 2.0572488, 0, 0, 4.0450845, 2.0572488, 2.938926, 2.8315594, 0, 0, -4.0450845, 2.0572488, -4.755282, 1.0815605, 0, 0, 4.755282, 1.0815605, 4.0450845, 2.0572488, 0, 0, -4.755282, 1.0815605, -5, 5.284853e-07, 0, 0, 5, 5.284853e-07, 4.755282, 1.0815605, 0, 0, -5, 5.284853e-07, -4.755283, -1.0815594, 0, 0, 4.755283, -1.0815594, 5, 5.284853e-07, 0, 0, -4.755283, -1.0815594, -4.045085, -2.0572488, 0, 0, 4.045085, -2.0572488, 4.755283, -1.0815594, 0, 0, -4.045085, -2.0572488, -2.9389272, -2.831559, 0, 0, 2.9389272, -2.831559, 4.045085, -2.0572488, 0, 0, -2.9389272, -2.831559, -1.5450854, -3.3286977, 0, 0, 1.5450854, -3.3286977, 2.9389272, -2.831559, 0, 0, -1.5450854, -3.3286977, -2.3245614e-06, -3.5, 0, 0, 2.3245614e-06, -3.5, 1.5450854, -3.3286977, 0, 0, -2.3245614e-06, -3.5, 1.5450834, -3.3286982, 0, 0, -1.5450834, -3.3286982, 2.3245614e-06, -3.5, 0, 0, 1.5450834, -3.3286982, 2.9389253, -2.83156, 0, 0, -2.9389253, -2.83156, -1.5450834, -3.3286982, 0, 0, 2.9389253, -2.83156, 4.045083, -2.05725, 0, 0, -4.045083, -2.05725, -2.9389253, -2.83156, 0, 0, 4.045083, -2.05725, 4.755282, -1.0815609, 0, 0, -4.755282, -1.0815609, -4.045083, -2.05725, 0, 0, 4.755282, -1.0815609, 5, 0, 0, 0, -5, 0, -4.755282, -1.0815609),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_trn2v"]
+data = PackedVector3Array(5, -4.5, 0, 4.7553, 4.5, 1.0816, 5, 4.5, 0, 5, -4.5, 0, 4.7553, -4.5, 1.0816, 4.7553, 4.5, 1.0816, 4.7553, -4.5, 1.0816, 4.0450997, 4.5, 2.0572, 4.7553, 4.5, 1.0816, 4.7553, -4.5, 1.0816, 4.0450997, -4.5, 2.0572, 4.0450997, 4.5, 2.0572, 4.0450997, -4.5, 2.0572, 2.9389, 4.5, 2.8316, 4.0450997, 4.5, 2.0572, 4.0450997, -4.5, 2.0572, 2.9389, -4.5, 2.8316, 2.9389, 4.5, 2.8316, 2.9389, -4.5, 2.8316, 1.5451, 4.5, 3.3286998, 2.9389, 4.5, 2.8316, 2.9389, -4.5, 2.8316, 1.5451, -4.5, 3.3286998, 1.5451, 4.5, 3.3286998, 1.5451, -4.5, 3.3286998, 0, 4.5, 3.5, 1.5451, 4.5, 3.3286998, 1.5451, -4.5, 3.3286998, 0, -4.5, 3.5, 0, 4.5, 3.5, 0, -4.5, 3.5, -1.5451, 4.5, 3.3286998, 0, 4.5, 3.5, 0, -4.5, 3.5, -1.5451, -4.5, 3.3286998, -1.5451, 4.5, 3.3286998, -1.5451, -4.5, 3.3286998, -2.9389, 4.5, 2.8316, -1.5451, 4.5, 3.3286998, -1.5451, -4.5, 3.3286998, -2.9389, -4.5, 2.8316, -2.9389, 4.5, 2.8316, -2.9389, -4.5, 2.8316, -4.0450997, 4.5, 2.0572, -2.9389, 4.5, 2.8316, -2.9389, -4.5, 2.8316, -4.0450997, -4.5, 2.0572, -4.0450997, 4.5, 2.0572, -4.0450997, -4.5, 2.0572, -4.7553, 4.5, 1.0816, -4.0450997, 4.5, 2.0572, -4.0450997, -4.5, 2.0572, -4.7553, -4.5, 1.0816, -4.7553, 4.5, 1.0816, -4.7553, -4.5, 1.0816, -5, 4.5, 0, -4.7553, 4.5, 1.0816, -4.7553, -4.5, 1.0816, -5, -4.5, 0, -5, 4.5, 0, -5, -4.5, 0, -4.7553, 4.5, -1.0816, -5, 4.5, 0, -5, -4.5, 0, -4.7553, -4.5, -1.0816, -4.7553, 4.5, -1.0816, -4.7553, -4.5, -1.0816, -4.0450997, 4.5, -2.0572, -4.7553, 4.5, -1.0816, -4.7553, -4.5, -1.0816, -4.0450997, -4.5, -2.0572, -4.0450997, 4.5, -2.0572, -4.0450997, -4.5, -2.0572, -2.9389, 4.5, -2.8316, -4.0450997, 4.5, -2.0572, -4.0450997, -4.5, -2.0572, -2.9389, -4.5, -2.8316, -2.9389, 4.5, -2.8316, -2.9389, -4.5, -2.8316, -1.5451, 4.5, -3.3286998, -2.9389, 4.5, -2.8316, -2.9389, -4.5, -2.8316, -1.5451, -4.5, -3.3286998, -1.5451, 4.5, -3.3286998, -1.5451, -4.5, -3.3286998, 0, 4.5, -3.5, -1.5451, 4.5, -3.3286998, -1.5451, -4.5, -3.3286998, 0, -4.5, -3.5, 0, 4.5, -3.5, 0, -4.5, -3.5, 1.5451, 4.5, -3.3286998, 0, 4.5, -3.5, 0, -4.5, -3.5, 1.5451, -4.5, -3.3286998, 1.5451, 4.5, -3.3286998, 1.5451, -4.5, -3.3286998, 2.9389, 4.5, -2.8316, 1.5451, 4.5, -3.3286998, 1.5451, -4.5, -3.3286998, 2.9389, -4.5, -2.8316, 2.9389, 4.5, -2.8316, 2.9389, -4.5, -2.8316, 4.0450997, 4.5, -2.0572999, 2.9389, 4.5, -2.8316, 2.9389, -4.5, -2.8316, 4.0450997, -4.5, -2.0572999, 4.0450997, 4.5, -2.0572999, 4.0450997, -4.5, -2.0572999, 4.7553, 4.5, -1.0816, 4.0450997, 4.5, -2.0572999, 4.0450997, -4.5, -2.0572999, 4.7553, -4.5, -1.0816, 4.7553, 4.5, -1.0816, 4.7553, -4.5, -1.0816, 5, 4.5, 0, 4.7553, 4.5, -1.0816, 4.7553, -4.5, -1.0816, 5, -4.5, 0, 5, 4.5, 0, 0, -4.5, 0, 4.7553, -4.5, 1.0816, 5, -4.5, 0, 0, 4.5, 0, 5, 4.5, 0, 4.7553, 4.5, 1.0816, 0, -4.5, 0, 4.0450997, -4.5, 2.0572, 4.7553, -4.5, 1.0816, 0, 4.5, 0, 4.7553, 4.5, 1.0816, 4.0450997, 4.5, 2.0572, 0, -4.5, 0, 2.9389, -4.5, 2.8316, 4.0450997, -4.5, 2.0572, 0, 4.5, 0, 4.0450997, 4.5, 2.0572, 2.9389, 4.5, 2.8316, 0, -4.5, 0, 1.5451, -4.5, 3.3286998, 2.9389, -4.5, 2.8316, 0, 4.5, 0, 2.9389, 4.5, 2.8316, 1.5451, 4.5, 3.3286998, 0, -4.5, 0, 0, -4.5, 3.5, 1.5451, -4.5, 3.3286998, 0, 4.5, 0, 1.5451, 4.5, 3.3286998, 0, 4.5, 3.5, 0, -4.5, 0, -1.5451, -4.5, 3.3286998, 0, -4.5, 3.5, 0, 4.5, 0, 0, 4.5, 3.5, -1.5451, 4.5, 3.3286998, 0, -4.5, 0, -2.9389, -4.5, 2.8316, -1.5451, -4.5, 3.3286998, 0, 4.5, 0, -1.5451, 4.5, 3.3286998, -2.9389, 4.5, 2.8316, 0, -4.5, 0, -4.0450997, -4.5, 2.0572, -2.9389, -4.5, 2.8316, 0, 4.5, 0, -2.9389, 4.5, 2.8316, -4.0450997, 4.5, 2.0572, 0, -4.5, 0, -4.7553, -4.5, 1.0816, -4.0450997, -4.5, 2.0572, 0, 4.5, 0, -4.0450997, 4.5, 2.0572, -4.7553, 4.5, 1.0816, 0, -4.5, 0, -5, -4.5, 0, -4.7553, -4.5, 1.0816, 0, 4.5, 0, -4.7553, 4.5, 1.0816, -5, 4.5, 0, 0, -4.5, 0, -4.7553, -4.5, -1.0816, -5, -4.5, 0, 0, 4.5, 0, -5, 4.5, 0, -4.7553, 4.5, -1.0816, 0, -4.5, 0, -4.0450997, -4.5, -2.0572, -4.7553, -4.5, -1.0816, 0, 4.5, 0, -4.7553, 4.5, -1.0816, -4.0450997, 4.5, -2.0572, 0, -4.5, 0, -2.9389, -4.5, -2.8316, -4.0450997, -4.5, -2.0572, 0, 4.5, 0, -4.0450997, 4.5, -2.0572, -2.9389, 4.5, -2.8316, 0, -4.5, 0, -1.5451, -4.5, -3.3286998, -2.9389, -4.5, -2.8316, 0, 4.5, 0, -2.9389, 4.5, -2.8316, -1.5451, 4.5, -3.3286998, 0, -4.5, 0, 0, -4.5, -3.5, -1.5451, -4.5, -3.3286998, 0, 4.5, 0, -1.5451, 4.5, -3.3286998, 0, 4.5, -3.5, 0, -4.5, 0, 1.5451, -4.5, -3.3286998, 0, -4.5, -3.5, 0, 4.5, 0, 0, 4.5, -3.5, 1.5451, 4.5, -3.3286998, 0, -4.5, 0, 2.9389, -4.5, -2.8316, 1.5451, -4.5, -3.3286998, 0, 4.5, 0, 1.5451, 4.5, -3.3286998, 2.9389, 4.5, -2.8316, 0, -4.5, 0, 4.0450997, -4.5, -2.0572999, 2.9389, -4.5, -2.8316, 0, 4.5, 0, 2.9389, 4.5, -2.8316, 4.0450997, 4.5, -2.0572999, 0, -4.5, 0, 4.7553, -4.5, -1.0816, 4.0450997, -4.5, -2.0572999, 0, 4.5, 0, 4.0450997, 4.5, -2.0572999, 4.7553, 4.5, -1.0816, 0, -4.5, 0, 5, -4.5, 0, 4.7553, -4.5, -1.0816, 0, 4.5, 0, 4.7553, 4.5, -1.0816, 5, 4.5, 0)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_uu6xs"]
+_surfaces = [{
+"aabb": AABB(-2, -3.5, -11.5, 4, 7, 23),
+"attribute_data": PackedByteArray("AACAQAAA4EAAAIBAAAAAAAAAAAAAAAAAAAAAAAAA4EAAAAAAAADgQAAAgEAAAOBAAACAQAAAAAAAAAAAAAAAAAAAAAAAAOBAAAC4QQAA4EAAALhBAAAAAAAAAAAAAAAAAAC4QQAA4EAAALhBAAAAAAAAAAAAAAAAAAAAAAAA4EAAAIBAAAC4QQAAgEAAAAAAAAAAAAAAAAAAAAAAAAC4QQAAAAAAALhBAACAQAAAuEEAAIBAAAAAAAAAAAAAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAwAAAYMAAADjBAAAAwAAAYEAAADjBAAAAQAAAYEAAADjBAAAAQAAAYMAAADjBAAAAwAAAYMAAADhBAAAAQAAAYMAAADhBAAAAQAAAYEAAADhBAAAAwAAAYEAAADhBAAAAwAAAYMAAADjBAAAAwAAAYMAAADhBAAAAwAAAYEAAADhBAAAAwAAAYEAAADjBAAAAQAAAYMAAADjBAAAAQAAAYEAAADjBAAAAQAAAYEAAADhBAAAAQAAAYMAAADhBAAAAwAAAYEAAADjBAAAAwAAAYEAAADhBAAAAQAAAYEAAADhBAAAAQAAAYEAAADjBAAAAwAAAYMAAADjBAAAAQAAAYMAAADjBAAAAQAAAYMAAADhBAAAAwAAAYMAAADhB/////wAA/z//////AAD/P/////8AAP8//////wAA/z//f/9/////P/9//3////8//3//f////z//f/9/////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/////f///AAD///9///8AAP///3///wAA////f///AAD/f///AAD/P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "1B4D8D8C-52CA-46FD-A37D-B7445984478F",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "EEA418F5-BC4B-489F-9FE9-D4D0A3840890",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A92E48C5-B3BD-4775-A38E-03B93BE2C74D",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "DFAC00DB-6F61-4163-B890-CB4BF0CBE4DB",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "8F5258AE-E93C-4C82-80E2-F41E5AF21346",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "AFC18CB3-DBDD-4777-8710-ABE1B1AB1F53",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["4F937194-0D9F-44CC-B0F1-D898FCF6FAE4", "52BB0E93-F8A0-4447-B120-713CBFB5DEAB", "7AA593AF-7BC6-4132-BE9A-AC1E64950385", "F72345F4-D3AF-4DF4-83E7-DE9D3CE54A36", "D58257FD-2430-472F-9697-3BE53653B6D5", "970CA47F-9364-49D4-BEF7-232C7459F957", "88DBB327-51B2-4863-BFBD-4C9473C21D52", "081E2C90-F6C7-4FFD-B8BF-D5AA50F74B3A"],
+"positions": PackedVector3Array(-2, -3.5, -11.5, -2, 3.5, -11.5, 2, 3.5, -11.5, 2, -3.5, -11.5, -2, -3.5, 11.5, 2, -3.5, 11.5, 2, 3.5, 11.5, -2, 3.5, 11.5, -2, -3.5, -11.5, -2, -3.5, 11.5, -2, 3.5, 11.5, -2, 3.5, -11.5, 2, -3.5, -11.5, 2, 3.5, -11.5, 2, 3.5, 11.5, 2, -3.5, 11.5, -2, 3.5, -11.5, -2, 3.5, 11.5, 2, 3.5, 11.5, 2, 3.5, -11.5, -2, -3.5, -11.5, 2, -3.5, -11.5, 2, -3.5, 11.5, -2, -3.5, 11.5),
+"recordIDs": ["E1E814DB-F9FA-4D35-B8DC-AF44A8A3A082", "E6EFFCDE-692C-47A5-8A50-962E06A7C065", "0D884FA7-8D26-4D4B-816F-25604B8EB18F", "71342DFE-EAF4-4958-BEBD-220AD8483FF3", "3057B527-5E58-47D0-8389-701ED1E5BD97", "6532C572-A06A-4C14-8472-85EE393F8EB7", "80D9D9E7-3BB6-46F3-A44E-51C4B509DE57", "C6BA3139-5606-4088-B32A-7D434E1F7AA1", "904F5B71-DEF7-44BE-95A8-205B103DEE8A", "2E5B5208-F211-4A9E-B4A3-ADF6372FECD2", "855B1896-1ACA-4C20-B910-58A0BE47506C", "C8D436DC-AF77-4180-B29D-E1A6B89E6DAE", "A7BAB1B9-CDAE-4C6B-AC7A-172ACC8ED984", "ABF69E8D-7BB0-4E7C-B3A7-A8895C848497", "B5448B8B-4456-492F-A467-4BAC3B4403F3", "79D2B9BA-F0F9-4C24-BF3E-4D31DA9A34D9", "7C5EBC55-F1E7-4791-98C3-193EC4950600", "5D6D9992-4EB1-42DF-B3F8-89085C9342F5", "FC3A08D7-DDB4-4209-8D15-71EF37F8B5F0", "5F6CA451-F1D4-401C-96F8-61A52B8D1925", "381A6F31-872B-423C-BF27-F583B01178FF", "4D81AF43-82B0-41F8-84C1-73D8C4C9961B", "20D4B174-1DF7-431B-965B-A239F4698F7D", "BC8F2B2F-CEC7-4FE9-93D3-50CFE24A398D"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cube",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [4.0, 7.0, 23.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 8.0, 20.0], [1.0, 11.0, 16.0], [2.0, 13.0, 19.0], [3.0, 12.0, 21.0], [4.0, 9.0, 23.0], [5.0, 15.0, 22.0], [6.0, 14.0, 18.0], [7.0, 10.0, 17.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(4, -6, 4, 1, 0, 1, 0, -6, 0, -6, 4, -6, 4, 1, 0, 1, 0, -6, 23, -6, 23, 1, 0, 1, 23, -6, 23, 1, 0, 1, 0, -6, 4, -22, 4, 1, 0, 1, 0, -22, 0, -22, 4, -22, 4, 1, 0, 1),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_r0du0"]
+data = PackedVector3Array(-2, -3.5, -11.5, 2, 3.5, -11.5, -2, 3.5, -11.5, -2, -3.5, -11.5, 2, -3.5, -11.5, 2, 3.5, -11.5, -2, -3.5, 11.5, 2, 3.5, 11.5, 2, -3.5, 11.5, -2, -3.5, 11.5, -2, 3.5, 11.5, 2, 3.5, 11.5, -2, -3.5, -11.5, -2, 3.5, 11.5, -2, -3.5, 11.5, -2, -3.5, -11.5, -2, 3.5, -11.5, -2, 3.5, 11.5, 2, -3.5, -11.5, 2, 3.5, 11.5, 2, 3.5, -11.5, 2, -3.5, -11.5, 2, -3.5, 11.5, 2, 3.5, 11.5, -2, 3.5, -11.5, 2, 3.5, 11.5, -2, 3.5, 11.5, -2, 3.5, -11.5, 2, 3.5, -11.5, 2, 3.5, 11.5, -2, -3.5, -11.5, 2, -3.5, 11.5, 2, -3.5, -11.5, -2, -3.5, -11.5, -2, -3.5, 11.5, 2, -3.5, 11.5)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_cm0pq"]
+_surfaces = [{
+"aabb": AABB(-17.5, -3.5, -2, 35, 7, 4),
+"attribute_data": PackedByteArray("AAAMQgAA4EAAAAxCAAAAAAAAAAAAAAAAAAAAAAAA4EAAAAAAAADgQAAADEIAAOBAAAAMQgAAAAAAAAAAAAAAAAAAAAAAAOBAAACAQAAA4EAAAIBAAAAAAAAAAAAAAAAAAACAQAAA4EAAAIBAAAAAAAAAAAAAAAAAAAAAAAAA4EAAAAxCAACAQAAADEIAAAAAAAAAAAAAAAAAAAAAAACAQAAAAAAAAIBAAAAMQgAAgEAAAAxCAAAAAAAAAAAAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AACMwQAAYMAAAADAAACMwQAAYEAAAADAAACMQQAAYEAAAADAAACMQQAAYMAAAADAAACMwQAAYMAAAABAAACMQQAAYMAAAABAAACMQQAAYEAAAABAAACMwQAAYEAAAABAAACMwQAAYMAAAADAAACMwQAAYMAAAABAAACMwQAAYEAAAABAAACMwQAAYEAAAADAAACMQQAAYMAAAADAAACMQQAAYEAAAADAAACMQQAAYEAAAABAAACMQQAAYMAAAABAAACMwQAAYEAAAADAAACMwQAAYEAAAABAAACMQQAAYEAAAABAAACMQQAAYEAAAADAAACMwQAAYMAAAADAAACMQQAAYMAAAADAAACMQQAAYMAAAABAAACMwQAAYMAAAABA/////wAA/z//////AAD/P/////8AAP8//////wAA/z//f/9/////P/9//3////8//3//f////z//f/9/////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/////f///AAD///9///8AAP///3///wAA////f///AAD/f///AAD/P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "6CE4C304-7172-433D-BB10-CF9B357269DB",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "1B9740E6-2488-444D-A99E-3F2C39E23C2A",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "179AB52B-EBB4-43E4-987E-A8C06EA6E034",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B09AAE0F-3ED3-4CCA-A68D-3549FE13809F",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A7D6E164-4FB0-418B-A1D5-B3CC21933F5B",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "698B11A8-E8CF-480D-9EE8-1B90407792F7",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["BC0D01AC-0C1A-45BB-A6BC-727888EB9C26", "7DCB7AE9-75E1-49D7-839E-13F6150F8E52", "4EFD4E9B-6A73-4996-A654-FB491D1B7C36", "DE0AB0BB-7F10-4ABF-8393-6494AEDECA52", "EA4BC665-8F62-474F-BF85-247328D52381", "0C5243C0-8C3C-46BD-936C-C76963B20427", "2E886D27-422D-4866-8D00-676D5F092E9A", "A0706914-81DD-4A77-AF1E-BE58B27275A6"],
+"positions": PackedVector3Array(-17.5, -3.5, -2, -17.5, 3.5, -2, 17.5, 3.5, -2, 17.5, -3.5, -2, -17.5, -3.5, 2, 17.5, -3.5, 2, 17.5, 3.5, 2, -17.5, 3.5, 2, -17.5, -3.5, -2, -17.5, -3.5, 2, -17.5, 3.5, 2, -17.5, 3.5, -2, 17.5, -3.5, -2, 17.5, 3.5, -2, 17.5, 3.5, 2, 17.5, -3.5, 2, -17.5, 3.5, -2, -17.5, 3.5, 2, 17.5, 3.5, 2, 17.5, 3.5, -2, -17.5, -3.5, -2, 17.5, -3.5, -2, 17.5, -3.5, 2, -17.5, -3.5, 2),
+"recordIDs": ["3679ABE2-644E-4C9E-B286-F1F6A2EC541F", "BB48158F-0C95-4465-B828-611D5E3828A7", "E29B0212-FBD9-4A65-B27A-AC17F2327A0A", "45EA51A9-A317-46C4-92C0-514881F99BB1", "F4FDDF5E-77D8-4D62-AABD-4BB79F4E1A44", "EEC97FD1-19C6-4802-A17E-FCAE8CCC5DCD", "7D13EF67-D585-4626-B390-572E399E7AEC", "363B824F-E52C-4B39-81E7-2263E9F773BE", "D93D28DC-5169-49B3-857F-FE88206A77E7", "D2A95D3F-A16B-4F8E-879F-80A322AB834F", "7AC9CD66-AF9F-4B76-A548-6F455A0B5F9E", "5A400BE0-7488-4EA7-93A2-A85F990B2051", "A2C9AE71-93E1-46A0-845C-5ADB2C80D286", "D42092E4-056B-4DEA-958B-FD4335B7393E", "A32B61D7-811E-4BB2-8E6F-63AF05EEBD4E", "6C494DB1-C3D0-46E2-9A44-43CC45EF24CA", "75DB7C96-2B2B-4184-988B-443F96B40C28", "DF3E20D2-E238-4050-96AB-C4436A6A6B5D", "B3342A2D-B0D3-44BF-A264-C5960DCA2C80", "E3EF5731-D19B-4FA6-9007-A9692D302C16", "21C4EC32-B755-4C1E-A7D8-5C2C00667191", "700417C0-6CB9-47A1-B941-1E8A8507FAE5", "31675B9E-18A2-4BE6-8ED1-A22F8E008FBA", "0211ADC3-4D00-4F4F-9305-4CB0842D598B"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cube",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [35.0, 7.0, 4.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 8.0, 20.0], [1.0, 11.0, 16.0], [2.0, 13.0, 19.0], [3.0, 12.0, 21.0], [4.0, 9.0, 23.0], [5.0, 15.0, 22.0], [6.0, 14.0, 18.0], [7.0, 10.0, 17.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(35, -6, 35, 1, 0, 1, 0, -6, 0, -6, 35, -6, 35, 1, 0, 1, 0, -6, 4, -6, 4, 1, 0, 1, 4, -6, 4, 1, 0, 1, 0, -6, 35, -3, 35, 1, 0, 1, 0, -3, 0, -3, 35, -3, 35, 1, 0, 1),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_fos0i"]
+data = PackedVector3Array(-17.5, -3.5, -2, 17.5, 3.5, -2, -17.5, 3.5, -2, -17.5, -3.5, -2, 17.5, -3.5, -2, 17.5, 3.5, -2, -17.5, -3.5, 2, 17.5, 3.5, 2, 17.5, -3.5, 2, -17.5, -3.5, 2, -17.5, 3.5, 2, 17.5, 3.5, 2, -17.5, -3.5, -2, -17.5, 3.5, 2, -17.5, -3.5, 2, -17.5, -3.5, -2, -17.5, 3.5, -2, -17.5, 3.5, 2, 17.5, -3.5, -2, 17.5, 3.5, 2, 17.5, 3.5, -2, 17.5, -3.5, -2, 17.5, -3.5, 2, 17.5, 3.5, 2, -17.5, 3.5, -2, 17.5, 3.5, 2, -17.5, 3.5, 2, -17.5, 3.5, -2, 17.5, 3.5, -2, 17.5, 3.5, 2, -17.5, -3.5, -2, 17.5, -3.5, 2, 17.5, -3.5, -2, -17.5, -3.5, -2, -17.5, -3.5, 2, 17.5, -3.5, 2)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_3dxm6"]
+_surfaces = [{
+"aabb": AABB(-12.5, -4.5, -7, 25, 9, 14),
+"attribute_data": PackedByteArray("AADIQQAAEEEAAMhBAAAAAAAAAAAAAAAAAAAAAAAAEEEAAAAAAAAQQQAAyEEAABBBAADIQQAAAAAAAAAAAAAAAAAAAAAAABBBAABgQQAAEEEAAGBBAAAAAAAAAAAAAAAAAABgQQAAEEEAAGBBAAAAAAAAAAAAAAAAAAAAAAAAEEEAAMhBAABgQQAAyEEAAAAAAAAAAAAAAAAAAAAAAABgQQAAAAAAAGBBAADIQQAAYEEAAMhBAAAAAAAAAAAAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYA"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AABIwQAAkMAAAODAAABIwQAAkEAAAODAAABIQQAAkEAAAODAAABIQQAAkMAAAODAAABIwQAAkMAAAOBAAABIQQAAkMAAAOBAAABIQQAAkEAAAOBAAABIwQAAkEAAAOBAAABIwQAAkMAAAODAAABIwQAAkMAAAOBAAABIwQAAkEAAAOBAAABIwQAAkEAAAODAAABIQQAAkMAAAODAAABIQQAAkEAAAODAAABIQQAAkEAAAOBAAABIQQAAkMAAAOBAAABIwQAAkEAAAODAAABIwQAAkEAAAOBAAABIQQAAkEAAAOBAAABIQQAAkEAAAODAAABIwQAAkMAAAODAAABIQQAAkMAAAODAAABIQQAAkMAAAOBAAABIwQAAkMAAAOBA/////wAA/z//////AAD/P/////8AAP8//////wAA/z//f/9/////P/9//3////8//3//f////z//f/9/////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/////f///AAD///9///8AAP///3///wAA////f///AAD/f///AAD/P/9///8AAP8//3///wAA/z//f///AAD/P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "312498E0-1ED3-4984-8B0B-97EA91BD82C8",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "86B1711F-6333-40E2-84C2-5588F65656A4",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "2DC39C12-A478-48C3-BC4B-0066E3ECC586",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E089942C-4C12-4E5B-9CEC-A61BD2264505",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C3F2C19D-14A7-4225-AFCC-C860B7DC35C7",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "AF50C98F-F117-4E9D-82A3-1C66ADDF249B",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "upperLeft",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["F9066938-F532-4856-8F46-78E16A5AE4EB", "AA2EDB71-E690-4E09-9C3E-D6D1A50B669C", "7A11EA1E-8D46-4A42-B7F7-F35554E6EE64", "AAEB1B64-6EBD-4560-972F-B317B02DC187", "9E10BD38-4976-47D4-8D64-293AB7A60C64", "00864EB0-BAA6-434C-BC5E-ABB827B96B93", "6D29A2ED-F87F-4170-92B9-80430171F842", "02F96030-300B-481C-B946-D3F72F2B664D"],
+"positions": PackedVector3Array(-12.5, -4.5, -7, -12.5, 4.5, -7, 12.5, 4.5, -7, 12.5, -4.5, -7, -12.5, -4.5, 7, 12.5, -4.5, 7, 12.5, 4.5, 7, -12.5, 4.5, 7, -12.5, -4.5, -7, -12.5, -4.5, 7, -12.5, 4.5, 7, -12.5, 4.5, -7, 12.5, -4.5, -7, 12.5, 4.5, -7, 12.5, 4.5, 7, 12.5, -4.5, 7, -12.5, 4.5, -7, -12.5, 4.5, 7, 12.5, 4.5, 7, 12.5, 4.5, -7, -12.5, -4.5, -7, 12.5, -4.5, -7, 12.5, -4.5, 7, -12.5, -4.5, 7),
+"recordIDs": ["28DC4893-AA20-416C-8DF0-F9EE51554CF4", "CB0C1A86-B7CE-4635-8716-EA5E017BAF64", "C1B33D82-B9D3-4ED5-BF6F-DF9498CBE595", "30A2405C-0725-4D66-AC0B-297F34DBE3C4", "360E1EEA-7556-4B00-A225-3D99A3671C47", "113DF56F-3FD6-47F6-AB24-74DB83108B64", "7B06B591-9C0B-44E8-91F4-CFC79E6EE6D1", "4F674EBF-3200-4773-BFB5-2222DFC4FCF3", "2E6D4D5B-079F-47BB-A33F-446033FD3306", "9C9F5AFE-CA7C-4D61-9E2D-B9D92A40DAF7", "B23EBE5D-F80F-4141-9C1C-EF5E62280232", "91F7BDB7-1142-48FB-AD9C-F67A44754FE1", "032878BF-C1F5-4A72-99B0-EDACBE5FC22A", "437D9546-42F4-467F-9D21-B731D5CC8130", "470179D4-E0C3-466B-963D-1DF6F4E765D9", "CF9B8A20-FA4F-4403-B5A4-7836916A994E", "498980DD-A551-47DA-9076-132C8FC742E6", "2A33823A-CE7C-402C-B89B-1E831B5D92AF", "44C0A9BE-DABD-4BF5-8FC8-41C3161E73CB", "CC1A3795-0AC3-4965-AD56-CE8F9A37D2AF", "C60CA58C-5432-4103-8190-420139E74ACE", "E104B8E8-390B-44B2-9344-94E4FDFA4069", "9B4AEF12-AFC6-4880-B993-146F36D976F6", "381B9BE6-2CCB-49FE-941F-E8B18717A120"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "cube",
+"parameters": {},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [25.0, 9.0, 14.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 8.0, 20.0], [1.0, 11.0, 16.0], [2.0, 13.0, 19.0], [3.0, 12.0, 21.0], [4.0, 9.0, 23.0], [5.0, 15.0, 22.0], [6.0, 14.0, 18.0], [7.0, 10.0, 17.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(25, -8, 25, 1, 0, 1, 0, -8, 0, -8, 25, -8, 25, 1, 0, 1, 0, -8, 14, -8, 14, 1, 0, 1, 14, -8, 14, 1, 0, 1, 0, -8, 25, -13, 25, 1, 0, 1, 0, -13, 0, -13, 25, -13, 25, 1, 0, 1),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_lgr22"]
+data = PackedVector3Array(-12.5, -4.5, -7, 12.5, 4.5, -7, -12.5, 4.5, -7, -12.5, -4.5, -7, 12.5, -4.5, -7, 12.5, 4.5, -7, -12.5, -4.5, 7, 12.5, 4.5, 7, 12.5, -4.5, 7, -12.5, -4.5, 7, -12.5, 4.5, 7, 12.5, 4.5, 7, -12.5, -4.5, -7, -12.5, 4.5, 7, -12.5, -4.5, 7, -12.5, -4.5, -7, -12.5, 4.5, -7, -12.5, 4.5, 7, 12.5, -4.5, -7, 12.5, 4.5, 7, 12.5, 4.5, -7, 12.5, -4.5, -7, 12.5, -4.5, 7, 12.5, 4.5, 7, -12.5, 4.5, -7, 12.5, 4.5, 7, -12.5, 4.5, 7, -12.5, 4.5, -7, 12.5, 4.5, -7, 12.5, 4.5, 7, -12.5, -4.5, -7, 12.5, -4.5, 7, 12.5, -4.5, -7, -12.5, -4.5, -7, -12.5, -4.5, 7, 12.5, -4.5, 7)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_trn2v"]
+_surfaces = [{
+"aabb": AABB(-1.5, -2.5, -3, 3, 5, 6),
+"attribute_data": PackedByteArray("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"),
+"format": 34359742487,
+"index_count": 468,
+"index_data": PackedByteArray("AAACAAEAAAADAAIABAAGAAUABAAHAAYACAAKAAkACAALAAoADAAOAA0ADAAPAA4AEAASABEAEAATABIAFAAWABUAFAAXABYAGAAaABkAGAAbABoAHAAeAB0AHAAfAB4AIAAiACEAIAAjACIAIAAkACMAIAAlACQAIAAhACUAJgAoACcAJgApACgAJgAqACkAJgArACoAJgAnACsALAAuAC0ALAAvAC4AMAAyADEAMAAzADIANAA2ADUANAA3ADYAOAA6ADkAOAA7ADoAOAA8ADsAOAA9ADwAOAA5AD0APgBAAD8APgBBAEAAPgBCAEEAPgBDAEIAPgA/AEMARABGAEUARABHAEYASABKAEkASABLAEoATABOAE0ATABPAE4AUABSAFEAUABTAFIAUABUAFMAUABVAFQAUABRAFUAVgBYAFcAVgBZAFgAVgBaAFkAVgBbAFoAVgBXAFsAXABeAF0AXABfAF4AYABiAGEAYABjAGIAZABmAGUAZABnAGYAaABqAGkAaABrAGoAaABsAGsAaABtAGwAaABpAG0AbgBwAG8AbgBxAHAAbgByAHEAbgBzAHIAbgBvAHMAdAB2AHUAdAB3AHYAeAB6AHkAeAB7AHoAfAB+AH0AfAB/AH4AgACCAIEAgACDAIIAgACEAIMAgACFAIQAgACBAIUAhgCIAIcAhgCJAIgAhgCKAIkAhgCLAIoAhgCHAIsAjACOAI0AjACPAI4AkACSAJEAkACTAJIAlACWAJUAlACXAJYAmACaAJkAmACbAJoAmACcAJsAmACdAJwAmACZAJ0AngCgAJ8AngChAKAAngCiAKEAngCjAKIAngCfAKMApACmAKUApACnAKYAqACqAKkAqACrAKoArACuAK0ArACvAK4AsACyALEAsACzALIAsAC0ALMAsAC1ALQAsACxALUAtgC4ALcAtgC5ALgAtgC6ALkAtgC7ALoAtgC3ALsAvAC+AL0AvAC/AL4AwADCAMEAwADDAMIAxADGAMUAxADHAMYAyADKAMkAyADLAMoAyADMAMsAyADNAMwAyADJAM0AzgDQAM8AzgDRANAAzgDSANEAzgDTANIAzgDPANMA1ADWANUA1ADXANYA2ADaANkA2ADbANoA3ADeAN0A3ADfAN4A4ADiAOEA4ADjAOIA4ADkAOMA4ADlAOQA4ADhAOUA5gDoAOcA5gDpAOgA5gDqAOkA5gDrAOoA5gDnAOsA7ADuAO0A7ADvAO4A"),
+"material": ExtResource("2_uu6xs"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 240,
+"vertex_data": PackedByteArray("AADAvwAAAMAAAEDAAADAvwAAAMCamRnAAADAPwAAAMCamRnAAADAPwAAAMAAAEDAAADAvwAAIMAAAEDAAADAvwAAAMAAAEDAAADAPwAAAMAAAEDAAADAPwAAIMAAAEDAAADAvwAAIMAAAEDAAADAPwAAIMAAAEDAAADAPwAAIMCamRnAAADAvwAAIMCamRnAAADAvwAAIMCamRnAAADAvwAAAMCamRnAAADAvwAAAMAAAEDAAADAvwAAIMAAAEDAAADAPwAAIMAAAEDAAADAPwAAAMAAAEDAAADAPwAAAMCamRnAAADAPwAAIMCamRnAAADAvwAAwL+amRnAAADAvwAAwL9nZua/AADAPwAAwL9nZua/AADAPwAAwL+amRnAAADAvwAAAMCamRnAAADAvwAAwL+amRnAAADAPwAAwL+amRnAAADAPwAAAMCamRnAAADAvwAAIMCamRnAAADAPwAAIMCamRnAAADAPwAAIMBnZua/AADAvwAAIMBnZua/AADAvwAAAMBwPQrAAADAvwAAIMBnZua/AADAvwAAwL9nZua/AADAvwAAwL+amRnAAADAvwAAAMCamRnAAADAvwAAIMCamRnAAADAPwAAAMBxPQrAAADAPwAAIMCamRnAAADAPwAAAMCamRnAAADAPwAAwL+amRnAAADAPwAAwL9nZua/AADAPwAAIMBnZua/AADAvwAAgL9nZua/AADAvwAAgL+ZmZm/AADAPwAAgL+ZmZm/AADAPwAAgL9nZua/AADAvwAAwL9nZua/AADAvwAAgL9nZua/AADAPwAAgL9nZua/AADAPwAAwL9nZua/AADAvwAAIMBnZua/AADAPwAAIMBnZua/AADAPwAAIMCZmZm/AADAvwAAIMCZmZm/AADAv5qZ2b8Vrse/AADAvwAAIMCZmZm/AADAvwAAgL+ZmZm/AADAvwAAgL9nZua/AADAvwAAwL9nZua/AADAvwAAIMBnZua/AADAP5qZ2b8Urse/AADAPwAAIMBnZua/AADAPwAAwL9nZua/AADAPwAAgL9nZua/AADAPwAAgL+ZmZm/AADAPwAAIMCZmZm/AADAvwAAAL+ZmZm/AADAvwAAAL+ZmRm/AADAPwAAAL+ZmRm/AADAPwAAAL+ZmZm/AADAvwAAgL+ZmZm/AADAvwAAAL+ZmZm/AADAPwAAAL+ZmZm/AADAPwAAgL+ZmZm/AADAvwAAIMCZmZm/AADAPwAAIMCZmZm/AADAPwAAIMCZmRm/AADAvwAAIMCZmRm/AADAvzMzs7+OwnW/AADAvwAAIMCZmRm/AADAvwAAAL+ZmRm/AADAvwAAAL+ZmZm/AADAvwAAgL+ZmZm/AADAvwAAIMCZmZm/AADAPzMzs7+OwnW/AADAPwAAIMCZmZm/AADAPwAAgL+ZmZm/AADAPwAAAL+ZmZm/AADAPwAAAL+ZmRm/AADAPwAAIMCZmRm/AADAvwAAAACZmRm/AADAvwAAAAAAAAAAAADAPwAAAAAAAAAAAADAPwAAAACZmRm/AADAvwAAAL+ZmRm/AADAvwAAAACZmRm/AADAPwAAAACZmRm/AADAPwAAAL+ZmRm/AADAvwAAIMCZmRm/AADAPwAAIMCZmRm/AADAPwAAIMAAAAAAAADAvwAAIMAAAAAAAADAv83MjL/rUbi+AADAvwAAIMAAAAAAAADAvwAAAAAAAAAAAADAvwAAAACZmRm/AADAvwAAAL+ZmRm/AADAvwAAIMCZmRm/AADAP83MjL/rUbi+AADAPwAAIMCZmRm/AADAPwAAAL+ZmRm/AADAPwAAAACZmRm/AADAPwAAAAAAAAAAAADAPwAAIMAAAAAAAADAvwAAAD8AAAAAAADAvwAAAD+cmRk/AADAPwAAAD+cmRk/AADAPwAAAD8AAAAAAADAvwAAAAAAAAAAAADAvwAAAD8AAAAAAADAPwAAAD8AAAAAAADAPwAAAAAAAAAAAADAvwAAIMAAAAAAAADAPwAAIMAAAAAAAADAPwAAIMCcmRk/AADAvwAAIMCcmRk/AADAv83MTL+TwnU+AADAvwAAIMCcmRk/AADAvwAAAD+cmRk/AADAvwAAAD8AAAAAAADAvwAAAAAAAAAAAADAvwAAIMAAAAAAAADAP83MTL+TwnU+AADAPwAAIMAAAAAAAADAPwAAAAAAAAAAAADAPwAAAD8AAAAAAADAPwAAAD+cmRk/AADAPwAAIMCcmRk/AADAvwAAgD+cmRk/AADAvwAAgD+ZmZk/AADAPwAAgD+ZmZk/AADAPwAAgD+cmRk/AADAvwAAAD+cmRk/AADAvwAAgD+cmRk/AADAPwAAgD+cmRk/AADAPwAAAD+cmRk/AADAvwAAIMCcmRk/AADAPwAAIMCcmRk/AADAPwAAIMCZmZk/AADAvwAAIMCZmZk/AADAvwAAAL8+Clc/AADAvwAAIMCZmZk/AADAvwAAgD+ZmZk/AADAvwAAgD+cmRk/AADAvwAAAD+cmRk/AADAvwAAIMCcmRk/AADAPwAAAL8+Clc/AADAPwAAIMCcmRk/AADAPwAAAD+cmRk/AADAPwAAgD+cmRk/AADAPwAAgD+ZmZk/AADAPwAAIMCZmZk/AADAvwAAwD+ZmZk/AADAvwAAwD9nZuY/AADAPwAAwD9nZuY/AADAPwAAwD+ZmZk/AADAvwAAgD+ZmZk/AADAvwAAwD+ZmZk/AADAPwAAwD+ZmZk/AADAPwAAgD+ZmZk/AADAvwAAIMCZmZk/AADAPwAAIMCZmZk/AADAPwAAIMBnZuY/AADAvwAAIMBnZuY/AADAv83MTL7rUbg/AADAvwAAIMBnZuY/AADAvwAAwD9nZuY/AADAvwAAwD+ZmZk/AADAvwAAgD+ZmZk/AADAvwAAIMCZmZk/AADAP83MTL7sUbg/AADAPwAAIMCZmZk/AADAPwAAgD+ZmZk/AADAPwAAwD+ZmZk/AADAPwAAwD9nZuY/AADAPwAAIMBnZuY/AADAvwAAAEBnZuY/AADAvwAAAECZmRlAAADAPwAAAECZmRlAAADAPwAAAEBnZuY/AADAvwAAwD9nZuY/AADAvwAAAEBnZuY/AADAPwAAAEBnZuY/AADAPwAAwD9nZuY/AADAvwAAIMBnZuY/AADAPwAAIMBnZuY/AADAPwAAIMCZmRlAAADAvwAAIMCZmRlAAADAv83MzD1cjwJAAADAvwAAIMCZmRlAAADAvwAAAECZmRlAAADAvwAAAEBnZuY/AADAvwAAwD9nZuY/AADAvwAAIMBnZuY/AADAP83MzD1cjwJAAADAPwAAIMBnZuY/AADAPwAAwD9nZuY/AADAPwAAAEBnZuY/AADAPwAAAECZmRlAAADAPwAAIMCZmRlAAADAvwAAIECZmRlAAADAvwAAIEAAAEBAAADAPwAAIEAAAEBAAADAPwAAIECZmRlAAADAvwAAAECZmRlAAADAvwAAIECZmRlAAADAPwAAIECZmRlAAADAPwAAAECZmRlAAADAvwAAIMCZmRlAAADAPwAAIMCZmRlAAADAPwAAIMAAAEBAAADAvwAAIMAAAEBAAADAv83MzD7C9ShAAADAvwAAIMAAAEBAAADAvwAAIEAAAEBAAADAvwAAIECZmRlAAADAvwAAAECZmRlAAADAvwAAIMCZmRlAAADAP83MzD7C9ShAAADAPwAAIMCZmRlAAADAPwAAAECZmRlAAADAPwAAIECZmRlAAADAPwAAIEAAAEBAAADAPwAAIMAAAEBAAADAPwAAIMAAAEBAAADAPwAAIEAAAEBAAADAvwAAIEAAAEBAAADAvwAAIMAAAEBA/3///wAA/z//f///AAD/P/9///8AAP8//3///wAA/z//////AAD/P/////8AAP8//////wAA/z//////AAD/P/9/AAD///8//38AAP///z//fwAA////P/9/AAD///8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z////9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9///8AAP8//3///wAA/z//f///AAD/P/9///8AAP8//////wAA/z//////AAD/P/////8AAP8//////wAA/z//fwAA////P/9/AAD///8//38AAP///z//fwAA////PwAA/3//f/8/AAD/f/9//z8AAP9//3//PwAA/3//f/8/AAD/f/9//z8AAP9//3//P////3///wAA////f///AAD///9///8AAP///3///wAA////f///AAD///9///8AAP9//3////8//3//f////z//f/9/////P/9//3////8/")
+}]
+metadata/_xogot_modeler = {
+"mesh": {
+"faces": [{
+"elementGroup": 0.0,
+"id": "3425AFC8-E700-4AEF-96A9-B0263A7F9648",
+"indices": PackedInt32Array(0, 1, 2, 0, 2, 3),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "2311824E-FF3E-4FB3-AAF2-8EF179A31742",
+"indices": PackedInt32Array(4, 5, 6, 4, 6, 7),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "10FC94FC-1575-43FF-B86B-DD73117A8542",
+"indices": PackedInt32Array(8, 9, 10, 8, 10, 11),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C394BE2B-4866-40FA-9423-BFA992C27452",
+"indices": PackedInt32Array(12, 13, 14, 12, 14, 15),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "8A2E58DF-B7BF-4D1A-90D3-B2F0420107B4",
+"indices": PackedInt32Array(16, 17, 18, 16, 18, 19),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B62DF457-D88E-4FE7-8FCC-E3C6B1E816C8",
+"indices": PackedInt32Array(20, 21, 22, 20, 22, 23),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "968DDDC8-4DF1-4659-9FB0-244D6DB8BFF7",
+"indices": PackedInt32Array(24, 25, 26, 24, 26, 27),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B8564533-EADF-4A70-BAE9-2361CA96C4C3",
+"indices": PackedInt32Array(28, 29, 30, 28, 30, 31),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "EEEC6035-54F3-494D-A291-FAC6BBAAE33A",
+"indices": PackedInt32Array(37, 32, 33, 37, 33, 34, 37, 34, 35, 37, 35, 36, 37, 36, 32),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "1F905A8B-C0FF-4B8C-9940-418E6FFA8A11",
+"indices": PackedInt32Array(43, 38, 39, 43, 39, 40, 43, 40, 41, 43, 41, 42, 43, 42, 38),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "556FA68B-D691-40E1-876C-DD00E96D02CA",
+"indices": PackedInt32Array(44, 45, 46, 44, 46, 47),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "A50F45B4-02BC-4CB7-A84C-EC064209B57D",
+"indices": PackedInt32Array(48, 49, 50, 48, 50, 51),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "6D39DF75-8946-455D-80DD-2E007689A393",
+"indices": PackedInt32Array(52, 53, 54, 52, 54, 55),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "1FE79CEC-E56E-46E4-8CD9-18D927C2C76D",
+"indices": PackedInt32Array(61, 56, 57, 61, 57, 58, 61, 58, 59, 61, 59, 60, 61, 60, 56),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "58E3D69E-685D-47FB-BEDB-B0E7A03422FE",
+"indices": PackedInt32Array(67, 62, 63, 67, 63, 64, 67, 64, 65, 67, 65, 66, 67, 66, 62),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E34F9F75-3DF6-4C36-9073-E57ECAC5CB96",
+"indices": PackedInt32Array(68, 69, 70, 68, 70, 71),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B162D21E-718D-4C3D-B04E-58BB6B8FC3AC",
+"indices": PackedInt32Array(72, 73, 74, 72, 74, 75),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "79C275F1-96CF-454A-B509-C7256DE17304",
+"indices": PackedInt32Array(76, 77, 78, 76, 78, 79),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "79F9DBA5-CFE1-45F6-82C9-119A079DA7A0",
+"indices": PackedInt32Array(85, 80, 81, 85, 81, 82, 85, 82, 83, 85, 83, 84, 85, 84, 80),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "91D71889-BEF3-408E-AA1D-8F75F3DE8F92",
+"indices": PackedInt32Array(91, 86, 87, 91, 87, 88, 91, 88, 89, 91, 89, 90, 91, 90, 86),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "56A5B227-B79F-4010-ADFA-24ADEC3BF53D",
+"indices": PackedInt32Array(92, 93, 94, 92, 94, 95),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "91591246-0DC6-4CE2-B5AC-35375E01E68D",
+"indices": PackedInt32Array(96, 97, 98, 96, 98, 99),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "FB471979-835E-430B-B87B-A864E2059765",
+"indices": PackedInt32Array(100, 101, 102, 100, 102, 103),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5B9AEFA8-6D9F-45F7-99E5-41D8CB8584BB",
+"indices": PackedInt32Array(109, 104, 105, 109, 105, 106, 109, 106, 107, 109, 107, 108, 109, 108, 104),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "F0C7134E-7065-424B-A2D2-B96D3DCCC05C",
+"indices": PackedInt32Array(115, 110, 111, 115, 111, 112, 115, 112, 113, 115, 113, 114, 115, 114, 110),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B12E39BC-3CC7-40CD-84A4-E9D11390469E",
+"indices": PackedInt32Array(116, 117, 118, 116, 118, 119),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "9AB438A1-9AC0-4F00-B334-3CFB42074D0B",
+"indices": PackedInt32Array(120, 121, 122, 120, 122, 123),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "5C50F792-C2AC-4DFD-BAD9-4F4C21017EC1",
+"indices": PackedInt32Array(124, 125, 126, 124, 126, 127),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B7E7236B-11E5-4AC8-85C5-CFD8656EA611",
+"indices": PackedInt32Array(133, 128, 129, 133, 129, 130, 133, 130, 131, 133, 131, 132, 133, 132, 128),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "C3FE6156-5C0C-4A67-9E20-430FA31BB3BB",
+"indices": PackedInt32Array(139, 134, 135, 139, 135, 136, 139, 136, 137, 139, 137, 138, 139, 138, 134),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "1C467146-4F60-4910-BCAE-7E6BCBC0BB9D",
+"indices": PackedInt32Array(140, 141, 142, 140, 142, 143),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "3B8A4BD6-8289-4AFC-A650-413C6927BC2D",
+"indices": PackedInt32Array(144, 145, 146, 144, 146, 147),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "47A6D0C6-92BD-4297-8517-2E2E59301D16",
+"indices": PackedInt32Array(148, 149, 150, 148, 150, 151),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E29C0163-1195-40F6-B6E6-CCA9834CD025",
+"indices": PackedInt32Array(157, 152, 153, 157, 153, 154, 157, 154, 155, 157, 155, 156, 157, 156, 152),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "893E3FEC-4F38-40A6-9576-5BB929B0DF81",
+"indices": PackedInt32Array(163, 158, 159, 163, 159, 160, 163, 160, 161, 163, 161, 162, 163, 162, 158),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "9570918E-AE77-4E4E-96AF-E63738323531",
+"indices": PackedInt32Array(164, 165, 166, 164, 166, 167),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "12BEB4F5-80A9-46E2-A930-D1E6563247D2",
+"indices": PackedInt32Array(168, 169, 170, 168, 170, 171),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "AE972698-2F46-4098-823D-F2A1DA3627D5",
+"indices": PackedInt32Array(172, 173, 174, 172, 174, 175),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "2A895BCB-56AB-4C4C-939C-57AF0694F621",
+"indices": PackedInt32Array(181, 176, 177, 181, 177, 178, 181, 178, 179, 181, 179, 180, 181, 180, 176),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "345DC292-9B1C-4AA5-A119-BBC2F72DC65A",
+"indices": PackedInt32Array(187, 182, 183, 187, 183, 184, 187, 184, 185, 187, 185, 186, 187, 186, 182),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "7C5939B7-630E-4115-8BFA-CD5222B0E432",
+"indices": PackedInt32Array(188, 189, 190, 188, 190, 191),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B3F18CC7-013C-4E35-B2C7-D01DAB6D1627",
+"indices": PackedInt32Array(192, 193, 194, 192, 194, 195),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "549DA4B9-D1C7-412C-B73D-C9EC4F0C074F",
+"indices": PackedInt32Array(196, 197, 198, 196, 198, 199),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "4204F4FA-1189-41F0-9F7F-9373B8AC7A7E",
+"indices": PackedInt32Array(205, 200, 201, 205, 201, 202, 205, 202, 203, 205, 203, 204, 205, 204, 200),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "DD183FE8-33B0-40A3-8193-8469754BD3D8",
+"indices": PackedInt32Array(211, 206, 207, 211, 207, 208, 211, 208, 209, 211, 209, 210, 211, 210, 206),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "36976BF9-3F8B-4748-B782-FDBF3A18C982",
+"indices": PackedInt32Array(212, 213, 214, 212, 214, 215),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E2556507-D351-49E6-A942-3867F15E4528",
+"indices": PackedInt32Array(216, 217, 218, 216, 218, 219),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "276D34FC-58D8-4EBF-A62D-414E1ADFF3D6",
+"indices": PackedInt32Array(220, 221, 222, 220, 222, 223),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "E5BBA71F-57BF-4CD0-B96D-40CA558DE580",
+"indices": PackedInt32Array(229, 224, 225, 229, 225, 226, 229, 226, 227, 229, 227, 228, 229, 228, 224),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "3A17EB29-229B-414C-9A6E-ABA43A1B6DE7",
+"indices": PackedInt32Array(235, 230, 231, 235, 231, 232, 235, 232, 233, 235, 233, 234, 235, 234, 230),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}, {
+"elementGroup": 0.0,
+"id": "B724D865-D893-4E6E-8EB0-B41EB535E9F7",
+"indices": PackedInt32Array(236, 237, 238, 236, 238, 239),
+"manualUV": false,
+"smoothingGroup": 0.0,
+"submeshIndex": 0.0,
+"textureGroup": 0.0,
+"uv": {
+"anchor": "none",
+"fill": "tile",
+"flipU": false,
+"flipV": false,
+"offset": [0.0, 0.0],
+"rotation": 0.0,
+"scale": [1.0, 1.0],
+"swapUV": false,
+"useWorldSpace": false
+}
+}],
+"isSelectable": true,
+"logicalVertexIDs": ["9CCACEAD-728C-489C-B3EB-C21ACD19CC37", "24947001-977A-4FF7-AE1E-9C615FFD09A3", "FCA532B3-EEA2-4495-ADFA-D8D65169C1BA", "9CEA99D6-CC4C-41F0-800F-AD088C8D8215", "2EE06642-1C40-4C7F-A1C0-A3193D223A15", "4531F700-E175-474D-A122-81B9B68D9875", "525AFB7A-510E-430D-AE38-3F705CE856BC", "B5AF1273-B7F3-41F8-B17B-75630CAD56C6", "DFDAB1D5-FD22-49D8-A058-1AAB97A788ED", "525B5F05-52E0-4111-89D0-587A050D274D", "BAE5A485-F9A8-4312-95AE-ED3371216CFF", "D1E62B28-37D1-4A05-B32B-CDC54D36BD70", "C33F9370-2AD0-41D2-8EA6-16B040E51BFD", "34EF3C3C-85F9-47B1-9034-45AF4FD3AE84", "66C60106-A0DB-4FE6-905F-79F35EE0EF39", "F8C76D98-4087-4D13-93A0-5D284CB2B659", "2E2783EA-7FC5-4F2F-AD49-8111BCC02CCF", "0A31361B-24FE-4C87-9DFD-144DBF53B5FE", "60151DC2-3350-4A3B-84AF-7A4623A4AF88", "414DE6C7-AC75-4D13-A13D-93FD740CE3FA", "8971FFD8-64CC-4AB0-96BB-DF118C8FACBD", "4AF0A695-C56E-4387-8A23-D9ED9D546D6C", "0DF7EBE2-80DA-41F3-912B-ADD32E3C9362", "52002AD0-73A9-40A7-B742-B5BA85B6954C", "005EB2D9-55EA-4FE5-921F-43EE7563B367", "B25DBE28-7189-4EFC-B468-D9990DF34351", "01886E8D-5951-4BFE-A887-414AEC0EBE3E", "4F6CE4EA-B2E6-4653-A8F4-734CA9F2D86F", "8BD37D35-4C9C-404E-B8FE-EB435F57661C", "724899E8-885A-4547-9339-3700EC970E9B", "5195F0CA-7B5C-4506-8CB5-432A6B039021", "6E74EE59-CB54-4E7C-BA64-C29AC2B581C9", "68DE38C2-1A12-4F80-BED3-4CB5856F3D73", "24B25E59-DC25-4DC0-AB2B-471F5CFA0104", "D03A361E-1A37-4D6F-9725-9139090A9E24", "B1FC73D0-FB19-4216-800B-719815108776", "8F16D9D2-39DD-4889-8D2D-3EC4E6518066", "2FE2A2B9-9739-45AB-8415-FE474E4D51E0", "A0F7C827-0146-4C05-9F24-3C1B8BFA5132", "C1BE2750-0D62-48D1-8E59-04C5E37F18CD", "D5E6201E-C4BF-4AD8-AF11-A61A90C04A43", "A9E07832-0EC4-49DC-8796-F5F7C60E855D", "9A51DCFE-7038-4EEA-9232-583D9FD4B8CE", "3F7874AF-5F95-495B-939A-848DB924188E", "4D36A02D-B605-4A1B-A1C6-A4D1E0312BBB", "4E7475B4-D659-4F11-9312-6A3763E42B55", "567B1CCF-9635-47A8-B472-DCD42A2137B1", "631FD422-C832-40E0-BA11-CCE76B3523FC", "23EAF2FA-9D6F-45CF-867A-EF116DE22292", "AE20D118-D7E8-43BC-A72D-738F3C2C4327", "CC8FDF79-FE12-4341-ADD7-E7F855491663", "010FFF3A-871E-46C1-A5CA-B8C1609B67F4", "1A0BA455-4061-488B-AD1F-20C07EDFF44B", "CAF267CD-0AD9-41A2-BC86-4BE3F2EE98DA", "627E375B-389E-4B88-B5CF-A92A40482D48", "12BA1D5A-F630-4F28-823D-C057C1E6A09F", "91F973FA-5A5B-4BEC-91FF-0138738231B1", "49DDE83E-44C2-4E73-BDB7-3A0063E01ADB", "E6EDDE2C-F948-4D9A-B4BF-7558951D4A0A", "B983A457-8D70-4727-8446-A8FCB208457C", "0E6781FC-9AB9-457F-8FF1-ABF8FE5EC540", "A4033E31-7B2D-4FEE-AD8F-845D50B116C7", "73860C8F-6DBE-413F-BC39-DEDD27A09B0B", "1051C0A9-4573-4B28-AEEC-04AD1D0E886A", "2B50E311-71C8-4A20-8B24-ED3B373A1DD2", "BCEDB560-BF1A-403B-AF4C-0B62AC276DDA", "7F888F86-AD53-42AB-8505-D0B9CF58CCBB", "822A6FD5-04DE-4139-9914-970727E2EF13", "40977AFD-0B54-4619-A0B0-53407264E462", "77DA94AB-2DAE-41D6-8B1D-4D75787F04E5", "22CD7A11-8088-4566-8038-E73508D87110", "BE8E3FBB-DD5C-4CC0-9A22-E2FF2A260B3D", "71BD6954-3585-4821-B3E5-03FD539648CD", "51697335-CCB3-4F87-89C2-734F53F71000", "9324E94A-C206-45D5-A230-CB0276046975", "7D98295A-3218-4805-A2E5-3E288DF04546", "E720212E-7D73-4C61-A7FF-1561135761D5", "63872C8E-12F3-4439-B091-E179D6CB8B69", "423138BA-7D29-48A8-9171-BFBE307686AD", "AA1E7420-860C-4738-9AAD-3E22D5C8D90A"],
+"positions": PackedVector3Array(-1.5, -2, -3, -1.5, -2, -2.4, 1.5, -2, -2.4, 1.5, -2, -3, -1.5, -2.5, -3, -1.5, -2, -3, 1.5, -2, -3, 1.5, -2.5, -3, -1.5, -2.5, -3, 1.5, -2.5, -3, 1.5, -2.5, -2.4, -1.5, -2.5, -2.4, -1.5, -2.5, -2.4, -1.5, -2, -2.4, -1.5, -2, -3, -1.5, -2.5, -3, 1.5, -2.5, -3, 1.5, -2, -3, 1.5, -2, -2.4, 1.5, -2.5, -2.4, -1.5, -1.5, -2.4, -1.5, -1.5, -1.8000001, 1.5, -1.5, -1.8000001, 1.5, -1.5, -2.4, -1.5, -2, -2.4, -1.5, -1.5, -2.4, 1.5, -1.5, -2.4, 1.5, -2, -2.4, -1.5, -2.5, -2.4, 1.5, -2.5, -2.4, 1.5, -2.5, -1.8000001, -1.5, -2.5, -1.8000001, -1.5, -2.5, -1.8000001, -1.5, -1.5, -1.8000001, -1.5, -1.5, -2.4, -1.5, -2, -2.4, -1.5, -2.5, -2.4, -1.5, -2, -2.1599998, 1.5, -2.5, -2.4, 1.5, -2, -2.4, 1.5, -1.5, -2.4, 1.5, -1.5, -1.8000001, 1.5, -2.5, -1.8000001, 1.5, -2, -2.16, -1.5, -1, -1.8000001, -1.5, -1, -1.1999999, 1.5, -1, -1.1999999, 1.5, -1, -1.8000001, -1.5, -1.5, -1.8000001, -1.5, -1, -1.8000001, 1.5, -1, -1.8000001, 1.5, -1.5, -1.8000001, -1.5, -2.5, -1.8000001, 1.5, -2.5, -1.8000001, 1.5, -2.5, -1.1999999, -1.5, -2.5, -1.1999999, -1.5, -2.5, -1.1999999, -1.5, -1, -1.1999999, -1.5, -1, -1.8000001, -1.5, -1.5, -1.8000001, -1.5, -2.5, -1.8000001, -1.5, -1.7, -1.5600001, 1.5, -2.5, -1.8000001, 1.5, -1.5, -1.8000001, 1.5, -1, -1.8000001, 1.5, -1, -1.1999999, 1.5, -2.5, -1.1999999, 1.5, -1.7, -1.56, -1.5, -0.5, -1.1999999, -1.5, -0.5, -0.59999996, 1.5, -0.5, -0.59999996, 1.5, -0.5, -1.1999999, -1.5, -1, -1.1999999, -1.5, -0.5, -1.1999999, 1.5, -0.5, -1.1999999, 1.5, -1, -1.1999999, -1.5, -2.5, -1.1999999, 1.5, -2.5, -1.1999999, 1.5, -2.5, -0.59999996, -1.5, -2.5, -0.59999996, -1.5, -2.5, -0.59999996, -1.5, -0.5, -0.59999996, -1.5, -0.5, -1.1999999, -1.5, -1, -1.1999999, -1.5, -2.5, -1.1999999, -1.5, -1.4, -0.9599999, 1.5, -2.5, -1.1999999, 1.5, -1, -1.1999999, 1.5, -0.5, -1.1999999, 1.5, -0.5, -0.59999996, 1.5, -2.5, -0.59999996, 1.5, -1.4, -0.9599999, -1.5, 0, -0.59999996, -1.5, 0, 0, 1.5, 0, 0, 1.5, 0, -0.59999996, -1.5, -0.5, -0.59999996, -1.5, 0, -0.59999996, 1.5, 0, -0.59999996, 1.5, -0.5, -0.59999996, -1.5, -2.5, -0.59999996, 1.5, -2.5, -0.59999996, 1.5, -2.5, 0, -1.5, -2.5, 0, -1.5, -2.5, 0, -1.5, 0, 0, -1.5, 0, -0.59999996, -1.5, -0.5, -0.59999996, -1.5, -2.5, -0.59999996, -1.5, -1.1, -0.35999998, 1.5, -2.5, -0.59999996, 1.5, -0.5, -0.59999996, 1.5, 0, -0.59999996, 1.5, 0, 0, 1.5, -2.5, 0, 1.5, -1.1, -0.35999998, -1.5, 0.5, 0, -1.5, 0.5, 0.60000014, 1.5, 0.5, 0.60000014, 1.5, 0.5, 0, -1.5, 0, 0, -1.5, 0.5, 0, 1.5, 0.5, 0, 1.5, 0, 0, -1.5, -2.5, 0, 1.5, -2.5, 0, 1.5, -2.5, 0.60000014, -1.5, -2.5, 0.60000014, -1.5, -2.5, 0.60000014, -1.5, 0.5, 0.60000014, -1.5, 0.5, 0, -1.5, 0, 0, -1.5, -2.5, 0, -1.5, -0.8, 0.24000005, 1.5, -2.5, 0, 1.5, 0, 0, 1.5, 0.5, 0, 1.5, 0.5, 0.60000014, 1.5, -2.5, 0.60000014, 1.5, -0.8, 0.24000005, -1.5, 1, 0.60000014, -1.5, 1, 1.1999999, 1.5, 1, 1.1999999, 1.5, 1, 0.60000014, -1.5, 0.5, 0.60000014, -1.5, 1, 0.60000014, 1.5, 1, 0.60000014, 1.5, 0.5, 0.60000014, -1.5, -2.5, 0.60000014, 1.5, -2.5, 0.60000014, 1.5, -2.5, 1.1999999, -1.5, -2.5, 1.1999999, -1.5, -2.5, 1.1999999, -1.5, 1, 1.1999999, -1.5, 1, 0.60000014, -1.5, 0.5, 0.60000014, -1.5, -2.5, 0.60000014, -1.5, -0.5, 0.84000003, 1.5, -2.5, 0.60000014, 1.5, 0.5, 0.60000014, 1.5, 1, 0.60000014, 1.5, 1, 1.1999999, 1.5, -2.5, 1.1999999, 1.5, -0.5, 0.84000003, -1.5, 1.5, 1.1999999, -1.5, 1.5, 1.8000001, 1.5, 1.5, 1.8000001, 1.5, 1.5, 1.1999999, -1.5, 1, 1.1999999, -1.5, 1.5, 1.1999999, 1.5, 1.5, 1.1999999, 1.5, 1, 1.1999999, -1.5, -2.5, 1.1999999, 1.5, -2.5, 1.1999999, 1.5, -2.5, 1.8000001, -1.5, -2.5, 1.8000001, -1.5, -2.5, 1.8000001, -1.5, 1.5, 1.8000001, -1.5, 1.5, 1.1999999, -1.5, 1, 1.1999999, -1.5, -2.5, 1.1999999, -1.5, -0.2, 1.4399999, 1.5, -2.5, 1.1999999, 1.5, 1, 1.1999999, 1.5, 1.5, 1.1999999, 1.5, 1.5, 1.8000001, 1.5, -2.5, 1.8000001, 1.5, -0.2, 1.44, -1.5, 2, 1.8000001, -1.5, 2, 2.3999999, 1.5, 2, 2.3999999, 1.5, 2, 1.8000001, -1.5, 1.5, 1.8000001, -1.5, 2, 1.8000001, 1.5, 2, 1.8000001, 1.5, 1.5, 1.8000001, -1.5, -2.5, 1.8000001, 1.5, -2.5, 1.8000001, 1.5, -2.5, 2.3999999, -1.5, -2.5, 2.3999999, -1.5, -2.5, 2.3999999, -1.5, 2, 2.3999999, -1.5, 2, 1.8000001, -1.5, 1.5, 1.8000001, -1.5, -2.5, 1.8000001, -1.5, 0.1, 2.04, 1.5, -2.5, 1.8000001, 1.5, 1.5, 1.8000001, 1.5, 2, 1.8000001, 1.5, 2, 2.3999999, 1.5, -2.5, 2.3999999, 1.5, 0.1, 2.04, -1.5, 2.5, 2.3999999, -1.5, 2.5, 3, 1.5, 2.5, 3, 1.5, 2.5, 2.3999999, -1.5, 2, 2.3999999, -1.5, 2.5, 2.3999999, 1.5, 2.5, 2.3999999, 1.5, 2, 2.3999999, -1.5, -2.5, 2.3999999, 1.5, -2.5, 2.3999999, 1.5, -2.5, 3, -1.5, -2.5, 3, -1.5, -2.5, 3, -1.5, 2.5, 3, -1.5, 2.5, 2.3999999, -1.5, 2, 2.3999999, -1.5, -2.5, 2.3999999, -1.5, 0.4, 2.6399999, 1.5, -2.5, 2.3999999, 1.5, 2, 2.3999999, 1.5, 2.5, 2.3999999, 1.5, 2.5, 3, 1.5, -2.5, 3, 1.5, 0.4, 2.6399999, 1.5, -2.5, 3, 1.5, 2.5, 3, -1.5, 2.5, 3, -1.5, -2.5, 3),
+"recordIDs": ["71592CCD-DE39-4F7D-913E-648349B6D6F3", "0271DCDC-899F-433C-97BE-D7599CF6D88A", "B29FDD25-AAFF-43D4-880D-E5C7FCE51113", "756541E9-E41F-4D4A-8233-F57400F4A1E6", "CC95A6D0-39C4-4E97-B86F-BD03792FC592", "E132A0BC-CCA6-44E9-A274-5BD72313FCC1", "DBDD72BC-16B8-44A8-BA2E-E7AEAF35DCBE", "BE52C9A1-B93F-418D-BD87-2382447E43AA", "AD8DF0FA-5BCD-4F47-AB04-EA5E6EE668CB", "FADF5A7A-F481-475A-8AED-5E8CB75A597D", "43F623F4-2B27-4616-984F-86FA5B0E8076", "B5860EAA-D54E-432F-8916-F84DDA49C86C", "3A42865F-33BC-461B-BD4B-C575AE60E5B3", "A9E7B34C-7368-470D-87ED-D6AEBF64B0FD", "1214C52D-A693-4715-A40B-99DF932C2C89", "557722F4-2610-48BF-BCDB-A1E21D9C8C1D", "13035E6D-714B-4BDB-8E0C-0969202DD996", "EDE82742-E68D-4582-AB59-E57B943049C9", "711C91F7-E53C-4B41-80DF-D368C44DD09A", "AADEFFEB-755C-4A94-BAE5-2EFBC478BA11", "088EB44F-6637-4962-B1C5-DE16CF394F37", "1A15370F-01E1-4FC5-B21E-3410B4FCD543", "58D1F826-3F23-4A49-A595-FEF1DD94A0EF", "0A0332F5-62ED-43A4-A2F9-F57BFCB63E2C", "38EE3DB9-9C91-42B7-A1E3-C300CC3281A2", "D73E740E-80AB-401F-A981-1BAF7663FF73", "8B9EA471-E22C-4765-8DD0-FA6B0885A7C0", "D28F1222-D560-4E1D-BE97-D9977469B169", "9966DDD7-09B7-46B3-B9E1-7318B960C2D1", "8D8691D0-661C-4ED4-9580-37E523F4766D", "53824410-E87D-4226-802C-DE9EB005964E", "14B9075E-7466-40C5-AC28-1700DCBDDDCC", "D39C6C9F-69B0-4B50-8A74-A637749B9EB9", "454D7B0B-8B0C-428B-8F1C-44949AB6E0AC", "70383567-BD90-486F-BF65-AB0904B7DBB8", "85DB1337-36F8-4E87-8224-5D10DA7BEBAE", "3D5AB4C3-53AF-47F2-B274-8158458AAD03", "94795038-78C4-4530-83BD-A34A019887F9", "63A1BE90-B0FC-4DBA-9B86-6B392DB15DB5", "BEFCA908-3868-41B9-AF96-B325B1C31387", "C5D609D1-B3E1-45EE-B3BC-4F51E0C282CF", "43E6667D-923E-460F-8D4D-A1BF09EB55E1", "3C342A86-BD55-4E19-9137-A3FDAD1E90BD", "B23BF569-5AC2-4249-A6EA-274290318D33", "100E5658-4814-498B-9CF5-12B63DB7F610", "80A085D2-1247-401D-97F1-B3A5DC559B09", "519A8073-4204-4E0A-8BFF-4F938901468A", "1B08CB33-C957-4337-A195-6F6412EF191F", "6D01F170-67F8-43BF-9374-34CE09FB2363", "6034E6DB-BD39-42E9-B11E-BE331A84587A", "4F207981-DE58-4FC4-8082-5AEDDDE8B44B", "2966C2A2-8EF1-427C-8F95-EC460BDED9E9", "EFE03D8B-4008-4B67-AA99-4FDE9C498943", "1CF9F485-3731-4273-AE46-D2A192F61A59", "E961A810-C9FC-49D9-AA05-43396DF49FBE", "8A3FD9E7-B619-48E2-8823-DF2529A84D81", "F59E7A66-4A66-456F-8C54-10D8D310C22F", "D5B4A18B-AB4D-4A3F-9E64-1346E0F58974", "190A4485-603C-447B-9CAF-A99F9208043C", "31047EAF-0AF9-46E3-96BA-663B43077E88", "128C0F53-5893-4797-8B0D-34F964B91457", "A11D5217-A8A3-4B1A-B0ED-A94B7E1A8023", "AF390B59-0C3A-4BEF-B4EE-2B45A2B35D9C", "4AE65692-D99C-4F17-A1CB-8569ACCB5E7F", "9B983E65-EFCE-410C-8E75-C33F7E40BD58", "0181AB02-4DB6-497E-948D-9F1AC13BA8BE", "B992DED4-A059-4F5C-9CE6-1C4065B7DC80", "04E380C6-E5C3-405A-B50A-D580794E6101", "E7B0E083-F9F7-43F4-BE51-C1645688A967", "105332EC-B601-4500-9D13-01C7738F8A07", "14D852E5-2874-4BB7-BB80-24AF1A9DFEDD", "C694D85D-6B80-44ED-95C2-5065F0ECEA25", "32407D45-640F-4E8B-A640-C765940404CE", "1920AD97-54A8-4EB8-BEAA-C72692B437F2", "1779A818-B970-44B9-AEF7-2AC268BA8C39", "88302831-943C-4DFF-928F-F14DCD64FFFD", "A59EA33B-1228-45CA-AFDA-58AA3DB1064E", "7A5C65B2-7AFB-4051-B305-ECB29D9DD658", "7BBF3FDA-8ED2-4BA5-B570-638DFFAE9783", "66762B31-6B0F-4093-AF54-FEF9DF698039", "57F280C9-9CD6-46F3-9955-F2DDA70FF252", "0B6A864F-EB6C-4F46-AEA8-6BE89B501778", "9FC7187C-34AF-421D-841B-2BCF8A096C65", "02C5B483-6160-41D8-83CA-4CC6E16C5C18", "112DBA14-CCF5-4444-824F-74DB1CCC734A", "4EE01C7C-775E-47FE-9FBB-A0CCBC3E803A", "C197D965-BD71-4431-AABC-FAC166FD249F", "DB563F04-6703-4CBA-994F-84513FBAB74B", "B4FBE5D7-D8AB-40CD-A6EF-79DCF08B0887", "5E8F88DD-233B-4DCF-B331-71221618B2DF", "8127276B-71F4-41B1-882F-D6327220EE4B", "BE64EFAF-C9C7-4DF7-86D5-AB2F58D4AC18", "EE3ECBC0-B14E-4E67-9B98-9F452696033B", "8AB6F087-1D7B-40B2-B671-77B796106C43", "93EAD613-C707-4428-B11C-000F9D2EEEE0", "B9795DCE-A2EE-4E4F-B514-96E96D8D3701", "A510CBA4-3AC6-45F3-97A6-12318DA20FB7", "44346F2C-3324-41A2-971E-0A04978212EE", "B39D3CD2-FE5A-4C09-8CA3-8E95EDC67C42", "B5CF91A7-0D2E-4890-A2B4-00FBB330A952", "F4D9C96C-DD9E-49AA-B741-C9F2A9463AB7", "70C2EF28-78CC-417B-9AE3-FE2275670F01", "895EB9E4-4E3C-40B2-8139-A7F2BC7534F0", "BB8B7744-987C-479F-9D8A-C2C3AA24BB01", "3CB1E079-A4B3-41EE-8F58-5F6F2B214B38", "B1BFD7B8-AABD-479C-A97A-2DAB46414071", "50B113E2-740F-4E26-AE6D-5C7F83EEC83D", "7F633047-F75A-4AF3-8911-790361E3E89D", "094B5716-E5B2-4B02-981A-947E699A318C", "70E01F10-30B5-4D3C-90C6-A3A6192958A1", "E4FAE73C-A830-411D-BAE7-A3B0E2E64B19", "70674C4E-983F-4C4D-99D3-82BCF7011DE2", "5B9D1A82-4B2A-49A3-97B3-A6D0E6747287", "A3BE8F9F-DD8E-403B-B217-980B858F4078", "BC58643C-DB30-4D01-BE53-7422D407737F", "EB182F32-A57D-425F-A21C-8D32D853A253", "C2B54E02-2941-45E3-956D-BA62E5E4FA23", "CE6786E9-5FC3-408B-A3CD-5005356A01AA", "930364BB-9145-4E56-A2F7-8FEB332E04FD", "C35B9415-C58D-4A27-A8D9-7294F06200E6", "16EF4CE8-961C-46BE-95F9-0813A674A192", "8911DC9C-BA43-4AEA-B7E7-20466458CFC5", "78F55BCA-42F1-467D-9031-C77ABF3AAE1F", "CE504847-7DEA-458A-9C09-CD35B00E0D1D", "AFACD7E7-0F2B-48BA-B672-8ABD854C387E", "6A5F2D28-BA0F-4E22-A253-3C37545300BE", "71DA6827-31D4-4BBE-B89E-FA46F4212419", "894F3177-70A3-4308-942D-8C3A2B21A8EE", "D89AB5F4-9F06-464C-BDB4-7FAFAE72BE55", "C9BB9E5B-5FEB-4A4C-BCA4-0418F3B02FA6", "964F2DA8-C207-4A78-BAB2-DE5F8CB08B0F", "45049718-9879-40D2-A4E4-36CDFEF17312", "9E38F48D-154F-48DD-B20A-724CA2CAE678", "B46F4262-FC31-4554-AB73-C8A3F81F9BC8", "8726727E-7EE6-4A66-A813-341064EC6D90", "0169C1E3-8B97-4178-8225-A7FACB0D8640", "7ECB0994-2BA8-486F-847F-AA0250BA0C36", "BB9E1111-6D55-4DFB-8408-2C9BB7593EF5", "4F848CC9-922B-4AA7-A804-9497B3DE007A", "56A9B12D-F970-4F0E-BFC3-A00B0110B4F1", "B6FAA398-FD33-4B57-BB29-6EC56370249E", "1F5B9C74-1E58-4A19-8D5E-F5D1BD259DBF", "87EB6917-FB2A-492D-B823-6E194C4B3055", "CA2CF879-A794-4BD3-AB33-589C49E7F8C2", "4899F46C-2B24-4C9D-9132-A34ED0E6AB37", "BB1B09C5-27D4-4D7F-880B-AA73E0294DCB", "69DCF5CC-241D-43A1-A534-4BED8615C4D8", "32CF80D6-DAA1-425C-9E72-09B0E925CDBA", "18DEA8C8-733F-4789-B092-85B8BA08A573", "151625FF-87CB-4119-A57A-0A81FDB32F29", "2235A335-2EBA-455D-8663-B8A839B9BC53", "B1F08473-4013-4A6E-A351-3A5260E84621", "656DB895-A7F4-414C-8A30-0BDDE77AB750", "6EB6DE81-532A-4F61-876A-48E94146275C", "79F1B5B8-02FE-4D71-82F1-84FB3F9FC963", "4823178F-8DBD-4F17-8AD5-019762DA984C", "D70CB148-DE6A-43D7-96DA-CD4C05BECFCC", "93C81E2A-D4DC-4EC3-B720-9A69801BE5CA", "6B4C56FC-0DEA-4FA4-B4CC-87146168B04B", "E300B2B6-7601-4DF7-BCAF-919743DBCD6A", "0757C886-5B09-4AF4-852B-E0F504357FD5", "80ABED3C-192D-4C9E-9FF3-A92242741E8F", "4BD08D96-F02A-4F2E-81F4-588F2699C5D9", "0F08A73F-4E8A-4830-A285-17EB96018424", "E8EFC76F-EDD9-4559-BBDE-ABC2C3E3D316", "C92CF06B-BA74-4ADF-8F38-448D529B17CD", "A6C74DDA-4768-4985-B50A-A8D1F09F0209", "68A07485-F422-488B-BD24-EEC53FA9E16B", "729DD4C8-A457-48F8-BA16-27C4FC2B7123", "8F12CB0B-83E1-4275-BA4F-6246CD2DDE96", "F364D0EC-1886-403E-9975-6281BA694E04", "6F6715CE-6DC1-4311-ADBB-F4FD7EC273BB", "69BDEA65-91CA-4275-8AAC-BD14C614E319", "3A152D06-2D61-47BE-9282-D7AEBC51647E", "57402D88-A69F-4981-AEBC-A48480FD92F4", "A21C9062-AA7B-4D3C-BA7C-F2EA685124AD", "1614699A-FBE4-4E0C-8936-1FCF19CB84BB", "2ECD6EC2-1918-47D0-80CD-E62DBAD51221", "011AB905-A54F-4C4C-B6BB-7F2BA7C13779", "C3846F6E-8FA4-4580-AFC6-571F5FC1ECB5", "2A033525-EFFE-4EF0-B59E-3FFADEAD8BDB", "A1D6286C-F9F4-4460-80E7-D49A27B516EE", "AAAF0B31-C13E-446D-8D10-CF0C2BAD644B", "8B917C50-2ADC-462D-BFE0-A903EB3A8DE3", "7A84F2CF-6D73-4396-BE87-0830CED80F83", "3695220C-B1C6-426D-93AE-FB3226B30A0D", "2363FD16-4C19-4A2F-810B-F5BE5F2CD983", "1A5B039B-9274-4DA6-AB4F-0B121102B43C", "96814A61-DC6D-4EB4-A4AB-962E4C650D00", "1AC9C34D-7CBE-4306-980C-A0F641C2666F", "BAB3A2F6-24C6-453A-AECC-C33E92699FD2", "D6EEFE3C-DEC2-44DF-B0CD-D3C6D90C6F90", "0ED8DED7-37E6-481A-85FE-3F9F70B066A2", "B3565A69-5401-4BDD-8DAF-443565B33A60", "70B9D168-3FC8-4553-BD2F-C7492FEC2BF5", "BEE6A3B7-FB00-4185-9152-C56C2E55FB42", "06F4CB67-1384-4824-A447-092077E2187E", "0A4F8A2D-20CF-471D-9E95-6F8B7006181B", "2E40EBA3-06E1-4377-B655-3A038F8275AB", "DA5C38F4-9C49-42FB-B5A9-E0172592BCED", "378F1391-2E33-4E8F-B17D-2662DAAE4253", "83DFC9F4-AE38-4C76-929D-47908D2BDA87", "2E937245-4689-4C81-AFB4-63CD8D977071", "3320389A-E946-42FA-A1BA-DC966C854412", "20336A2B-4A5B-408C-A177-B13CC31F18F0", "26070873-5FA0-4D84-819B-80DB20CB7EF7", "3E0A25E7-E224-4DF3-B69B-FD52FFAA6FA2", "4FA37E87-D2C2-41FF-97BF-C3EDA91D2AD9", "A822815E-276D-4492-9EBD-07122798BB0D", "C9013D54-93CC-4DCA-9D9A-D9274CD4C626", "34EC8353-6524-41D7-9B6C-61F2E105B3CE", "2B86CAFE-1BAD-4AC5-A383-6059448CDD1D", "BAEACD16-B36A-4C29-AC6A-C641D6F6DBE4", "3DEA82E7-AE77-4165-BF61-41AA59D0352C", "34F8844E-7D53-40C6-A9E2-EE359C303269", "66E8E1E4-1952-4EF5-85D5-39673794A1B0", "F61C0340-933E-48BE-9E92-21BC4786E13F", "73EF40C7-8026-4AE4-BC3C-4BE86F60D40D", "3446C15A-EDE2-4645-AAA3-BA353E1BEBB2", "181FD8B8-5C35-40AA-A3BD-6A7BBAAB9FBB", "2EC06740-9E49-487B-B736-DDEB474A4233", "B6BD7E16-5D2D-4639-8D8C-2D5AF466B255", "FDEA26AB-8E06-48C2-B79B-B4C067EB3D16", "FBD34F8B-AC57-408A-A617-9A1D40217752", "D45B5BAE-2245-4FEE-BA1D-50BE554FDE32", "6004F523-008C-4235-A4CC-00AC20D972D3", "D49813D3-6B19-4C4A-AD12-9182A16592E9", "C2067A59-2E45-41B2-AC08-C30B86C3C917", "E8465CD5-1E2F-44BB-A055-B1B04E4E6486", "B5D7BABF-D415-47A2-B3F5-BBA6020ECAFC", "F84CC274-6A17-4F57-A745-A8446272685C", "A320C9DE-AB8A-4116-93F7-770252B56E42", "2BA2790B-5797-49A3-82BB-8B475B0C7C40", "4542E5B1-120F-47F3-B65D-F4B3870FC8E6", "9A562901-EE6D-4FC1-90CC-37DFEADA5681", "96A29A33-4741-4206-8865-DDD32A984398", "D1A3183D-3704-4C2F-8E37-0D4254F1D8F6", "E07C35AA-1C9A-4C16-B3A6-012FCDF90D60", "A1C77479-C9F2-453A-80CD-E1C67D7751CE", "6D790B70-AC1B-4F1F-BDCD-1D3B919B5104"],
+"selection": {
+"edges": [],
+"faces": [],
+"vertices": []
+},
+"shape": {
+"generatedVersion": 1.0,
+"kind": "stairs",
+"parameters": {
+"innerRadius": 0.0
+},
+"pivotRatio": [0.5, 0.5, 0.5],
+"rotation": [0.0, 0.0, 0.0, 1.0],
+"size": [3.0, 5.0, 6.0]
+},
+"sharedTextures": [],
+"sharedVertices": [[0.0, 5.0, 14.0], [1.0, 13.0, 24.0, 35.0], [2.0, 18.0, 27.0, 39.0], [3.0, 6.0, 17.0], [4.0, 8.0, 15.0], [7.0, 9.0, 16.0], [10.0, 19.0, 29.0, 38.0], [11.0, 12.0, 28.0, 36.0], [20.0, 25.0, 34.0], [21.0, 33.0, 48.0, 59.0], [22.0, 41.0, 51.0, 63.0], [23.0, 26.0, 40.0], [30.0, 42.0, 53.0, 62.0], [31.0, 32.0, 52.0, 60.0], [37.0], [43.0], [44.0, 49.0, 58.0], [45.0, 57.0, 72.0, 83.0], [46.0, 65.0, 75.0, 87.0], [47.0, 50.0, 64.0], [54.0, 66.0, 77.0, 86.0], [55.0, 56.0, 76.0, 84.0], [61.0], [67.0], [68.0, 73.0, 82.0], [69.0, 81.0, 96.0, 107.0], [70.0, 89.0, 99.0, 111.0], [71.0, 74.0, 88.0], [78.0, 90.0, 101.0, 110.0], [79.0, 80.0, 100.0, 108.0], [85.0], [91.0], [92.0, 97.0, 106.0], [93.0, 105.0, 120.0, 131.0], [94.0, 113.0, 123.0, 135.0], [95.0, 98.0, 112.0], [102.0, 114.0, 125.0, 134.0], [103.0, 104.0, 124.0, 132.0], [109.0], [115.0], [116.0, 121.0, 130.0], [117.0, 129.0, 144.0, 155.0], [118.0, 137.0, 147.0, 159.0], [119.0, 122.0, 136.0], [126.0, 138.0, 149.0, 158.0], [127.0, 128.0, 148.0, 156.0], [133.0], [139.0], [140.0, 145.0, 154.0], [141.0, 153.0, 168.0, 179.0], [142.0, 161.0, 171.0, 183.0], [143.0, 146.0, 160.0], [150.0, 162.0, 173.0, 182.0], [151.0, 152.0, 172.0, 180.0], [157.0], [163.0], [164.0, 169.0, 178.0], [165.0, 177.0, 192.0, 203.0], [166.0, 185.0, 195.0, 207.0], [167.0, 170.0, 184.0], [174.0, 186.0, 197.0, 206.0], [175.0, 176.0, 196.0, 204.0], [181.0], [187.0], [188.0, 193.0, 202.0], [189.0, 201.0, 216.0, 227.0], [190.0, 209.0, 219.0, 231.0], [191.0, 194.0, 208.0], [198.0, 210.0, 221.0, 230.0], [199.0, 200.0, 220.0, 228.0], [205.0], [211.0], [212.0, 217.0, 226.0], [213.0, 225.0, 238.0], [214.0, 233.0, 237.0], [215.0, 218.0, 232.0], [222.0, 234.0, 236.0], [223.0, 224.0, 239.0], [229.0], [235.0]],
+"unwrap": {
+"angleError": 8.0,
+"areaError": 15.0,
+"hardAngle": 88.0,
+"packMargin": 20.0
+},
+"uv0": PackedVector2Array(1.5, -3, 1.5, -2.4, -1.5, -2.4, -1.5, -3, 1.5, -2.5, 1.5, -2, -1.5, -2, -1.5, -2.5, -1.5, -3, 1.5, -3, 1.5, -2.4, -1.5, -2.4, -2.4, -2.5, -2.4, -2, -3, -2, -3, -2.5, 3, -2.5, 3, -2, 2.4, -2, 2.4, -2.5, 1.5, -2.4, 1.5, -1.8000001, -1.5, -1.8000001, -1.5, -2.4, 1.5, -2, 1.5, -1.5, -1.5, -1.5, -1.5, -2, -1.5, -2.4, 1.5, -2.4, 1.5, -1.8000001, -1.5, -1.8000001, -1.8000001, -2.5, -1.8000001, -1.5, -2.4, -1.5, -2.4, -2, -2.4, -2.5, -2.1599998, -2, 2.4, -2.5, 2.4, -2, 2.4, -1.5, 1.8000001, -1.5, 1.8000001, -2.5, 2.16, -2, 1.5, -1.8000001, 1.5, -1.1999999, -1.5, -1.1999999, -1.5, -1.8000001, 1.5, -1.5, 1.5, -1, -1.5, -1, -1.5, -1.5, -1.5, -1.8000001, 1.5, -1.8000001, 1.5, -1.1999999, -1.5, -1.1999999, -1.1999999, -2.5, -1.1999999, -1, -1.8000001, -1, -1.8000001, -1.5, -1.8000001, -2.5, -1.5600001, -1.7, 1.8000001, -2.5, 1.8000001, -1.5, 1.8000001, -1, 1.1999999, -1, 1.1999999, -2.5, 1.56, -1.7, 1.5, -1.1999999, 1.5, -0.59999996, -1.5, -0.59999996, -1.5, -1.1999999, 1.5, -1, 1.5, -0.5, -1.5, -0.5, -1.5, -1, -1.5, -1.1999999, 1.5, -1.1999999, 1.5, -0.59999996, -1.5, -0.59999996, -0.59999996, -2.5, -0.59999996, -0.5, -1.1999999, -0.5, -1.1999999, -1, -1.1999999, -2.5, -0.9599999, -1.4, 1.1999999, -2.5, 1.1999999, -1, 1.1999999, -0.5, 0.59999996, -0.5, 0.59999996, -2.5, 0.9599999, -1.4, 1.5, -0.59999996, 1.5, 0, -1.5, 0, -1.5, -0.59999996, 1.5, -0.5, 1.5, 0, -1.5, 0, -1.5, -0.5, -1.5, -0.59999996, 1.5, -0.59999996, 1.5, 0, -1.5, 0, 0, -2.5, 0, 0, -0.59999996, 0, -0.59999996, -0.5, -0.59999996, -2.5, -0.35999998, -1.1, 0.59999996, -2.5, 0.59999996, -0.5, 0.59999996, 0, 0, 0, 0, -2.5, 0.35999998, -1.1, 1.5, 0, 1.5, 0.60000014, -1.5, 0.60000014, -1.5, 0, 1.5, 0, 1.5, 0.5, -1.5, 0.5, -1.5, 0, -1.5, 0, 1.5, 0, 1.5, 0.60000014, -1.5, 0.60000014, 0.60000014, -2.5, 0.60000014, 0.5, 0, 0.5, 0, 0, 0, -2.5, 0.24000005, -0.8, 0, -2.5, 0, 0, 0, 0.5, -0.60000014, 0.5, -0.60000014, -2.5, -0.24000005, -0.8, 1.5, 0.60000014, 1.5, 1.1999999, -1.5, 1.1999999, -1.5, 0.60000014, 1.5, 0.5, 1.5, 1, -1.5, 1, -1.5, 0.5, -1.5, 0.60000014, 1.5, 0.60000014, 1.5, 1.1999999, -1.5, 1.1999999, 1.1999999, -2.5, 1.1999999, 1, 0.60000014, 1, 0.60000014, 0.5, 0.60000014, -2.5, 0.84000003, -0.5, -0.60000014, -2.5, -0.60000014, 0.5, -0.60000014, 1, -1.1999999, 1, -1.1999999, -2.5, -0.84000003, -0.5, 1.5, 1.1999999, 1.5, 1.8000001, -1.5, 1.8000001, -1.5, 1.1999999, 1.5, 1, 1.5, 1.5, -1.5, 1.5, -1.5, 1, -1.5, 1.1999999, 1.5, 1.1999999, 1.5, 1.8000001, -1.5, 1.8000001, 1.8000001, -2.5, 1.8000001, 1.5, 1.1999999, 1.5, 1.1999999, 1, 1.1999999, -2.5, 1.4399999, -0.2, -1.1999999, -2.5, -1.1999999, 1, -1.1999999, 1.5, -1.8000001, 1.5, -1.8000001, -2.5, -1.44, -0.2, 1.5, 1.8000001, 1.5, 2.3999999, -1.5, 2.3999999, -1.5, 1.8000001, 1.5, 1.5, 1.5, 2, -1.5, 2, -1.5, 1.5, -1.5, 1.8000001, 1.5, 1.8000001, 1.5, 2.3999999, -1.5, 2.3999999, 2.3999999, -2.5, 2.3999999, 2, 1.8000001, 2, 1.8000001, 1.5, 1.8000001, -2.5, 2.04, 0.1, -1.8000001, -2.5, -1.8000001, 1.5, -1.8000001, 2, -2.3999999, 2, -2.3999999, -2.5, -2.04, 0.1, 1.5, 2.3999999, 1.5, 3, -1.5, 3, -1.5, 2.3999999, 1.5, 2, 1.5, 2.5, -1.5, 2.5, -1.5, 2, -1.5, 2.3999999, 1.5, 2.3999999, 1.5, 3, -1.5, 3, 3, -2.5, 3, 2.5, 2.3999999, 2.5, 2.3999999, 2, 2.3999999, -2.5, 2.6399999, 0.4, -2.3999999, -2.5, -2.3999999, 2, -2.3999999, 2.5, -3, 2.5, -3, -2.5, -2.6399999, 0.4, 1.5, -2.5, 1.5, 2.5, -1.5, 2.5, -1.5, -2.5),
+"versionIndex": 1.0
+},
+"surfaceSlots": [0.0],
+"version": 4.0
+}
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_03owx"]
+data = PackedVector3Array(-1.5, -2, -3, 1.5, -2, -2.3999999, -1.5, -2, -2.3999999, -1.5, -2, -3, 1.5, -2, -3, 1.5, -2, -2.3999999, -1.5, -2.5, -3, 1.5, -2, -3, -1.5, -2, -3, -1.5, -2.5, -3, 1.5, -2.5, -3, 1.5, -2, -3, -1.5, -2.5, -3, 1.5, -2.5, -2.3999999, 1.5, -2.5, -3, -1.5, -2.5, -3, -1.5, -2.5, -2.3999999, 1.5, -2.5, -2.3999999, -1.5, -2.5, -2.3999999, -1.5, -2, -3, -1.5, -2, -2.3999999, -1.5, -2.5, -2.3999999, -1.5, -2.5, -3, -1.5, -2, -3, 1.5, -2.5, -3, 1.5, -2, -2.3999999, 1.5, -2, -3, 1.5, -2.5, -3, 1.5, -2.5, -2.3999999, 1.5, -2, -2.3999999, -1.5, -1.5, -2.3999999, 1.5, -1.5, -1.8, -1.5, -1.5, -1.8, -1.5, -1.5, -2.3999999, 1.5, -1.5, -2.3999999, 1.5, -1.5, -1.8, -1.5, -2, -2.3999999, 1.5, -1.5, -2.3999999, -1.5, -1.5, -2.3999999, -1.5, -2, -2.3999999, 1.5, -2, -2.3999999, 1.5, -1.5, -2.3999999, -1.5, -2.5, -2.3999999, 1.5, -2.5, -1.8, 1.5, -2.5, -2.3999999, -1.5, -2.5, -2.3999999, -1.5, -2.5, -1.8, 1.5, -2.5, -1.8, -1.5, -2, -2.1599998, -1.5, -1.5, -1.8, -1.5, -2.5, -1.8, -1.5, -2, -2.1599998, -1.5, -1.5, -2.3999999, -1.5, -1.5, -1.8, -1.5, -2, -2.1599998, -1.5, -2, -2.3999999, -1.5, -1.5, -2.3999999, -1.5, -2, -2.1599998, -1.5, -2.5, -2.3999999, -1.5, -2, -2.3999999, -1.5, -2, -2.1599998, -1.5, -2.5, -1.8, -1.5, -2.5, -2.3999999, 1.5, -2, -2.1599998, 1.5, -2, -2.3999999, 1.5, -2.5, -2.3999999, 1.5, -2, -2.1599998, 1.5, -1.5, -2.3999999, 1.5, -2, -2.3999999, 1.5, -2, -2.1599998, 1.5, -1.5, -1.8, 1.5, -1.5, -2.3999999, 1.5, -2, -2.1599998, 1.5, -2.5, -1.8, 1.5, -1.5, -1.8, 1.5, -2, -2.1599998, 1.5, -2.5, -2.3999999, 1.5, -2.5, -1.8, -1.5, -1, -1.8, 1.5, -1, -1.1999999, -1.5, -1, -1.1999999, -1.5, -1, -1.8, 1.5, -1, -1.8, 1.5, -1, -1.1999999, -1.5, -1.5, -1.8, 1.5, -1, -1.8, -1.5, -1, -1.8, -1.5, -1.5, -1.8, 1.5, -1.5, -1.8, 1.5, -1, -1.8, -1.5, -2.5, -1.8, 1.5, -2.5, -1.1999999, 1.5, -2.5, -1.8, -1.5, -2.5, -1.8, -1.5, -2.5, -1.1999999, 1.5, -2.5, -1.1999999, -1.5, -1.6999999, -1.56, -1.5, -1, -1.1999999, -1.5, -2.5, -1.1999999, -1.5, -1.6999999, -1.56, -1.5, -1, -1.8, -1.5, -1, -1.1999999, -1.5, -1.6999999, -1.56, -1.5, -1.5, -1.8, -1.5, -1, -1.8, -1.5, -1.6999999, -1.56, -1.5, -2.5, -1.8, -1.5, -1.5, -1.8, -1.5, -1.6999999, -1.56, -1.5, -2.5, -1.1999999, -1.5, -2.5, -1.8, 1.5, -1.6999999, -1.56, 1.5, -1.5, -1.8, 1.5, -2.5, -1.8, 1.5, -1.6999999, -1.56, 1.5, -1, -1.8, 1.5, -1.5, -1.8, 1.5, -1.6999999, -1.56, 1.5, -1, -1.1999999, 1.5, -1, -1.8, 1.5, -1.6999999, -1.56, 1.5, -2.5, -1.1999999, 1.5, -1, -1.1999999, 1.5, -1.6999999, -1.56, 1.5, -2.5, -1.8, 1.5, -2.5, -1.1999999, -1.5, -0.5, -1.1999999, 1.5, -0.5, -0.59999996, -1.5, -0.5, -0.59999996, -1.5, -0.5, -1.1999999, 1.5, -0.5, -1.1999999, 1.5, -0.5, -0.59999996, -1.5, -1, -1.1999999, 1.5, -0.5, -1.1999999, -1.5, -0.5, -1.1999999, -1.5, -1, -1.1999999, 1.5, -1, -1.1999999, 1.5, -0.5, -1.1999999, -1.5, -2.5, -1.1999999, 1.5, -2.5, -0.59999996, 1.5, -2.5, -1.1999999, -1.5, -2.5, -1.1999999, -1.5, -2.5, -0.59999996, 1.5, -2.5, -0.59999996, -1.5, -1.4, -0.96, -1.5, -0.5, -0.59999996, -1.5, -2.5, -0.59999996, -1.5, -1.4, -0.96, -1.5, -0.5, -1.1999999, -1.5, -0.5, -0.59999996, -1.5, -1.4, -0.96, -1.5, -1, -1.1999999, -1.5, -0.5, -1.1999999, -1.5, -1.4, -0.96, -1.5, -2.5, -1.1999999, -1.5, -1, -1.1999999, -1.5, -1.4, -0.96, -1.5, -2.5, -0.59999996, -1.5, -2.5, -1.1999999, 1.5, -1.4, -0.96, 1.5, -1, -1.1999999, 1.5, -2.5, -1.1999999, 1.5, -1.4, -0.96, 1.5, -0.5, -1.1999999, 1.5, -1, -1.1999999, 1.5, -1.4, -0.96, 1.5, -0.5, -0.59999996, 1.5, -0.5, -1.1999999, 1.5, -1.4, -0.96, 1.5, -2.5, -0.59999996, 1.5, -0.5, -0.59999996, 1.5, -1.4, -0.96, 1.5, -2.5, -1.1999999, 1.5, -2.5, -0.59999996, -1.5, 0, -0.59999996, 1.5, 0, 0, -1.5, 0, 0, -1.5, 0, -0.59999996, 1.5, 0, -0.59999996, 1.5, 0, 0, -1.5, -0.5, -0.59999996, 1.5, 0, -0.59999996, -1.5, 0, -0.59999996, -1.5, -0.5, -0.59999996, 1.5, -0.5, -0.59999996, 1.5, 0, -0.59999996, -1.5, -2.5, -0.59999996, 1.5, -2.5, 0, 1.5, -2.5, -0.59999996, -1.5, -2.5, -0.59999996, -1.5, -2.5, 0, 1.5, -2.5, 0, -1.5, -1.1, -0.35999998, -1.5, 0, 0, -1.5, -2.5, 0, -1.5, -1.1, -0.35999998, -1.5, 0, -0.59999996, -1.5, 0, 0, -1.5, -1.1, -0.35999998, -1.5, -0.5, -0.59999996, -1.5, 0, -0.59999996, -1.5, -1.1, -0.35999998, -1.5, -2.5, -0.59999996, -1.5, -0.5, -0.59999996, -1.5, -1.1, -0.35999998, -1.5, -2.5, 0, -1.5, -2.5, -0.59999996, 1.5, -1.1, -0.35999998, 1.5, -0.5, -0.59999996, 1.5, -2.5, -0.59999996, 1.5, -1.1, -0.35999998, 1.5, 0, -0.59999996, 1.5, -0.5, -0.59999996, 1.5, -1.1, -0.35999998, 1.5, 0, 0, 1.5, 0, -0.59999996, 1.5, -1.1, -0.35999998, 1.5, -2.5, 0, 1.5, 0, 0, 1.5, -1.1, -0.35999998, 1.5, -2.5, -0.59999996, 1.5, -2.5, 0, -1.5, 0.5, 0, 1.5, 0.5, 0.59999996, -1.5, 0.5, 0.59999996, -1.5, 0.5, 0, 1.5, 0.5, 0, 1.5, 0.5, 0.59999996, -1.5, 0, 0, 1.5, 0.5, 0, -1.5, 0.5, 0, -1.5, 0, 0, 1.5, 0, 0, 1.5, 0.5, 0, -1.5, -2.5, 0, 1.5, -2.5, 0.59999996, 1.5, -2.5, 0, -1.5, -2.5, 0, -1.5, -2.5, 0.59999996, 1.5, -2.5, 0.59999996, -1.5, -0.79999995, 0.24, -1.5, 0.5, 0.59999996, -1.5, -2.5, 0.59999996, -1.5, -0.79999995, 0.24, -1.5, 0.5, 0, -1.5, 0.5, 0.59999996, -1.5, -0.79999995, 0.24, -1.5, 0, 0, -1.5, 0.5, 0, -1.5, -0.79999995, 0.24, -1.5, -2.5, 0, -1.5, 0, 0, -1.5, -0.79999995, 0.24, -1.5, -2.5, 0.59999996, -1.5, -2.5, 0, 1.5, -0.79999995, 0.24, 1.5, 0, 0, 1.5, -2.5, 0, 1.5, -0.79999995, 0.24, 1.5, 0.5, 0, 1.5, 0, 0, 1.5, -0.79999995, 0.24, 1.5, 0.5, 0.59999996, 1.5, 0.5, 0, 1.5, -0.79999995, 0.24, 1.5, -2.5, 0.59999996, 1.5, 0.5, 0.59999996, 1.5, -0.79999995, 0.24, 1.5, -2.5, 0, 1.5, -2.5, 0.59999996, -1.5, 1, 0.59999996, 1.5, 1, 1.1999999, -1.5, 1, 1.1999999, -1.5, 1, 0.59999996, 1.5, 1, 0.59999996, 1.5, 1, 1.1999999, -1.5, 0.5, 0.59999996, 1.5, 1, 0.59999996, -1.5, 1, 0.59999996, -1.5, 0.5, 0.59999996, 1.5, 0.5, 0.59999996, 1.5, 1, 0.59999996, -1.5, -2.5, 0.59999996, 1.5, -2.5, 1.1999999, 1.5, -2.5, 0.59999996, -1.5, -2.5, 0.59999996, -1.5, -2.5, 1.1999999, 1.5, -2.5, 1.1999999, -1.5, -0.5, 0.84, -1.5, 1, 1.1999999, -1.5, -2.5, 1.1999999, -1.5, -0.5, 0.84, -1.5, 1, 0.59999996, -1.5, 1, 1.1999999, -1.5, -0.5, 0.84, -1.5, 0.5, 0.59999996, -1.5, 1, 0.59999996, -1.5, -0.5, 0.84, -1.5, -2.5, 0.59999996, -1.5, 0.5, 0.59999996, -1.5, -0.5, 0.84, -1.5, -2.5, 1.1999999, -1.5, -2.5, 0.59999996, 1.5, -0.5, 0.84, 1.5, 0.5, 0.59999996, 1.5, -2.5, 0.59999996, 1.5, -0.5, 0.84, 1.5, 1, 0.59999996, 1.5, 0.5, 0.59999996, 1.5, -0.5, 0.84, 1.5, 1, 1.1999999, 1.5, 1, 0.59999996, 1.5, -0.5, 0.84, 1.5, -2.5, 1.1999999, 1.5, 1, 1.1999999, 1.5, -0.5, 0.84, 1.5, -2.5, 0.59999996, 1.5, -2.5, 1.1999999, -1.5, 1.5, 1.1999999, 1.5, 1.5, 1.8, -1.5, 1.5, 1.8, -1.5, 1.5, 1.1999999, 1.5, 1.5, 1.1999999, 1.5, 1.5, 1.8, -1.5, 1, 1.1999999, 1.5, 1.5, 1.1999999, -1.5, 1.5, 1.1999999, -1.5, 1, 1.1999999, 1.5, 1, 1.1999999, 1.5, 1.5, 1.1999999, -1.5, -2.5, 1.1999999, 1.5, -2.5, 1.8, 1.5, -2.5, 1.1999999, -1.5, -2.5, 1.1999999, -1.5, -2.5, 1.8, 1.5, -2.5, 1.8, -1.5, -0.19999999, 1.4399999, -1.5, 1.5, 1.8, -1.5, -2.5, 1.8, -1.5, -0.19999999, 1.4399999, -1.5, 1.5, 1.1999999, -1.5, 1.5, 1.8, -1.5, -0.19999999, 1.4399999, -1.5, 1, 1.1999999, -1.5, 1.5, 1.1999999, -1.5, -0.19999999, 1.4399999, -1.5, -2.5, 1.1999999, -1.5, 1, 1.1999999, -1.5, -0.19999999, 1.4399999, -1.5, -2.5, 1.8, -1.5, -2.5, 1.1999999, 1.5, -0.19999999, 1.4399999, 1.5, 1, 1.1999999, 1.5, -2.5, 1.1999999, 1.5, -0.19999999, 1.4399999, 1.5, 1.5, 1.1999999, 1.5, 1, 1.1999999, 1.5, -0.19999999, 1.4399999, 1.5, 1.5, 1.8, 1.5, 1.5, 1.1999999, 1.5, -0.19999999, 1.4399999, 1.5, -2.5, 1.8, 1.5, 1.5, 1.8, 1.5, -0.19999999, 1.4399999, 1.5, -2.5, 1.1999999, 1.5, -2.5, 1.8, -1.5, 2, 1.8, 1.5, 2, 2.3999999, -1.5, 2, 2.3999999, -1.5, 2, 1.8, 1.5, 2, 1.8, 1.5, 2, 2.3999999, -1.5, 1.5, 1.8, 1.5, 2, 1.8, -1.5, 2, 1.8, -1.5, 1.5, 1.8, 1.5, 1.5, 1.8, 1.5, 2, 1.8, -1.5, -2.5, 1.8, 1.5, -2.5, 2.3999999, 1.5, -2.5, 1.8, -1.5, -2.5, 1.8, -1.5, -2.5, 2.3999999, 1.5, -2.5, 2.3999999, -1.5, 0.099999994, 2.04, -1.5, 2, 2.3999999, -1.5, -2.5, 2.3999999, -1.5, 0.099999994, 2.04, -1.5, 2, 1.8, -1.5, 2, 2.3999999, -1.5, 0.099999994, 2.04, -1.5, 1.5, 1.8, -1.5, 2, 1.8, -1.5, 0.099999994, 2.04, -1.5, -2.5, 1.8, -1.5, 1.5, 1.8, -1.5, 0.099999994, 2.04, -1.5, -2.5, 2.3999999, -1.5, -2.5, 1.8, 1.5, 0.099999994, 2.04, 1.5, 1.5, 1.8, 1.5, -2.5, 1.8, 1.5, 0.099999994, 2.04, 1.5, 2, 1.8, 1.5, 1.5, 1.8, 1.5, 0.099999994, 2.04, 1.5, 2, 2.3999999, 1.5, 2, 1.8, 1.5, 0.099999994, 2.04, 1.5, -2.5, 2.3999999, 1.5, 2, 2.3999999, 1.5, 0.099999994, 2.04, 1.5, -2.5, 1.8, 1.5, -2.5, 2.3999999, -1.5, 2.5, 2.3999999, 1.5, 2.5, 3, -1.5, 2.5, 3, -1.5, 2.5, 2.3999999, 1.5, 2.5, 2.3999999, 1.5, 2.5, 3, -1.5, 2, 2.3999999, 1.5, 2.5, 2.3999999, -1.5, 2.5, 2.3999999, -1.5, 2, 2.3999999, 1.5, 2, 2.3999999, 1.5, 2.5, 2.3999999, -1.5, -2.5, 2.3999999, 1.5, -2.5, 3, 1.5, -2.5, 2.3999999, -1.5, -2.5, 2.3999999, -1.5, -2.5, 3, 1.5, -2.5, 3, -1.5, 0.39999998, 2.6399999, -1.5, 2.5, 3, -1.5, -2.5, 3, -1.5, 0.39999998, 2.6399999, -1.5, 2.5, 2.3999999, -1.5, 2.5, 3, -1.5, 0.39999998, 2.6399999, -1.5, 2, 2.3999999, -1.5, 2.5, 2.3999999, -1.5, 0.39999998, 2.6399999, -1.5, -2.5, 2.3999999, -1.5, 2, 2.3999999, -1.5, 0.39999998, 2.6399999, -1.5, -2.5, 3, -1.5, -2.5, 2.3999999, 1.5, 0.39999998, 2.6399999, 1.5, 2, 2.3999999, 1.5, -2.5, 2.3999999, 1.5, 0.39999998, 2.6399999, 1.5, 2.5, 2.3999999, 1.5, 2, 2.3999999, 1.5, 0.39999998, 2.6399999, 1.5, 2.5, 3, 1.5, 2.5, 2.3999999, 1.5, 0.39999998, 2.6399999, 1.5, -2.5, 3, 1.5, 2.5, 3, 1.5, 0.39999998, 2.6399999, 1.5, -2.5, 2.3999999, 1.5, -2.5, 3, 1.5, -2.5, 3, -1.5, 2.5, 3, 1.5, 2.5, 3, 1.5, -2.5, 3, -1.5, -2.5, 3, -1.5, 2.5, 3)
+
+[node name="Main" type="Node3D" unique_id=1290392849]
+script = ExtResource("1_glv2v")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1903773344]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 405.21204, 386.53998, 0)
+light_energy = 0.26
+shadow_enabled = true
+
+[node name="PlayerSpawn" type="Marker3D" parent="." unique_id=1292436955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2914705, 0)
+
+[node name="LifeMarkers" type="Node3D" parent="." unique_id=1390129540]
+
+[node name="Life" type="Marker3D" parent="LifeMarkers" unique_id=580944892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.99949, 1.040967, 20.0088)
+
+[node name="Life2" type="Marker3D" parent="LifeMarkers" unique_id=342156136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.999489, 0.878715, 25.0088)
+
+[node name="Life3" type="Marker3D" parent="LifeMarkers" unique_id=148732452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.00051, 0.71938, 30.0088)
+
+[node name="Life4" type="Marker3D" parent="LifeMarkers" unique_id=1257188008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.00051, 1.456514, 0.008801)
+
+[node name="Life5" type="Marker3D" parent="LifeMarkers" unique_id=881588074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.000511, 1.79485, -11.9912)
+
+[node name="Life6" type="Marker3D" parent="LifeMarkers" unique_id=810030779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.99949, 2.039865, -19.9912)
+
+[node name="Life7" type="Marker3D" parent="LifeMarkers" unique_id=1608724349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.99949, 1.565953, 0.008801)
+
+[node name="Life8" type="Marker3D" parent="LifeMarkers" unique_id=72078068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.99949, 2.453664, -34.9912)
+
+[node name="targetCubeRg" type="RigidBody3D" parent="." unique_id=429013896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5415162, 2.7861857, 6.2736807)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="targetCubeRg" unique_id=910308333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1143658, 0)
+shape = SubResource("BoxShape3D_uu6xs")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="targetCubeRg" unique_id=2045412241]
+transform = Transform3D(1.6, 0, 0, 0, 1.2, 0, 0, 0, 1.6, 0, -0.922168, 0)
+material_override = SubResource("StandardMaterial3D_dnd5y")
+mesh = SubResource("BoxMesh_gwwqv")
+
+[node name="Arena" type="MeshInstance3D" parent="." unique_id=1922023901]
+transform = Transform3D(1.5201613, 0.0014587507, 0.038334027, -0.0017249726, 0.999683, -0.07497467, -0.0196095, 0.02514674, 2.9783168, -52, 0.73198986, -40)
+mesh = SubResource("ArrayMesh_r0du0")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Arena" unique_id=114154493]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arena/ModelerCollision" unique_id=1443017878]
+shape = SubResource("ConcavePolygonShape3D_cm0pq")
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1961169136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.262531, 2.4378662, 11.836233)
+mesh = SubResource("ArrayMesh_fos0i")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube" unique_id=998379535]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube/ModelerCollision" unique_id=1762263950]
+shape = SubResource("ConcavePolygonShape3D_3dxm6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Cube/ModelerCollision" unique_id=593496395]
+shape = SubResource("ConcavePolygonShape3D_3dxm6")
+
+[node name="Cylinder" type="MeshInstance3D" parent="." unique_id=338097250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 5.41656, 11.5)
+mesh = SubResource("ArrayMesh_lgr22")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cylinder" unique_id=785085385]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder/ModelerCollision" unique_id=2007501245]
+shape = SubResource("ConcavePolygonShape3D_trn2v")
+
+[node name="Cylinder2" type="MeshInstance3D" parent="." unique_id=634285872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 5.41656, -15.8456955)
+mesh = SubResource("ArrayMesh_lgr22")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cylinder2" unique_id=286933565]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder2/ModelerCollision" unique_id=1029325755]
+shape = SubResource("ConcavePolygonShape3D_trn2v")
+
+[node name="Cube2" type="MeshInstance3D" parent="." unique_id=467945931]
+transform = Transform3D(1, 0, 0, 0, 0.40795472, 0, 0, 0, 1, -12.938683, 2.2161036, -2.008667)
+mesh = SubResource("ArrayMesh_uu6xs")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube2" unique_id=474365624]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube2/ModelerCollision" unique_id=738129320]
+shape = SubResource("ConcavePolygonShape3D_r0du0")
+
+[node name="Cube3" type="MeshInstance3D" parent="." unique_id=449749356]
+transform = Transform3D(1, 0, 0, 0, 0.7215395, 0, 0, 0, 1, 21.257782, 2.9209929, 17.88229)
+mesh = SubResource("ArrayMesh_cm0pq")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube3" unique_id=41181983]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube3/ModelerCollision" unique_id=1892485762]
+shape = SubResource("ConcavePolygonShape3D_fos0i")
+
+[node name="Cube4" type="MeshInstance3D" parent="." unique_id=1696437344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.257782, 4.801983, -27.011364)
+mesh = SubResource("ArrayMesh_cm0pq")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube4" unique_id=164067879]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube4/ModelerCollision" unique_id=1575899627]
+shape = SubResource("ConcavePolygonShape3D_fos0i")
+
+[node name="Cube5" type="MeshInstance3D" parent="." unique_id=1986364155]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -39.81281, 4.937916, -27.011364)
+mesh = SubResource("ArrayMesh_cm0pq")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube5" unique_id=770064970]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube5/ModelerCollision" unique_id=1584818527]
+shape = SubResource("ConcavePolygonShape3D_fos0i")
+
+[node name="Cube6" type="MeshInstance3D" parent="." unique_id=645529049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.5, 4.68312, -67.050545)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube6" unique_id=1063387987]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube6/ModelerCollision" unique_id=1322285836]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube7" type="MeshInstance3D" parent="." unique_id=47577367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.62504, 4.595397, -9.948522)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube7" unique_id=1827194574]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube7/ModelerCollision" unique_id=609429595]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube9" type="MeshInstance3D" parent="." unique_id=77275458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.012566, 4.595397, 23.947437)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube9" unique_id=1963548297]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube9/ModelerCollision" unique_id=150504022]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube10" type="MeshInstance3D" parent="." unique_id=167701846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.012566, 4.595397, -61.098164)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube10" unique_id=1787923940]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube10/ModelerCollision" unique_id=1194051641]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube11" type="MeshInstance3D" parent="." unique_id=497315881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.162888, 4.595397, -39.751835)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube11" unique_id=1578397423]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube11/ModelerCollision" unique_id=1545565820]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube12" type="MeshInstance3D" parent="." unique_id=1131176106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.146942, 4.595397, -52.24649)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube12" unique_id=585334566]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube12/ModelerCollision" unique_id=326409273]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube13" type="MeshInstance3D" parent="." unique_id=1899929063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.779312, 4.595397, -4.368622)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube13" unique_id=1606235706]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube13/ModelerCollision" unique_id=389419848]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Cube8" type="MeshInstance3D" parent="." unique_id=1765665968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.5, 4.595397, 34.04786)
+mesh = SubResource("ArrayMesh_3dxm6")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Cube8" unique_id=150474358]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube8/ModelerCollision" unique_id=1791936308]
+shape = SubResource("ConcavePolygonShape3D_lgr22")
+
+[node name="Stairs" type="MeshInstance3D" parent="." unique_id=894747047]
+transform = Transform3D(-3.4619177e-08, 0, -1, 0, 0.48951226, 0, 0.79199445, 0, -4.371139e-08, -7.8164167, 2.248217, -1.6443748)
+mesh = SubResource("ArrayMesh_trn2v")
+metadata/_xogot_modeler_collision = {
+"auto_resize": false,
+"original_layers": 1,
+"original_visible": true,
+"role": "detail",
+"shape": "mesh"
+}
+
+[node name="ModelerCollision" type="StaticBody3D" parent="Stairs" unique_id=1282233851]
+metadata/_xogot_modeler_generated_collision = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stairs/ModelerCollision" unique_id=2034868913]
+shape = SubResource("ConcavePolygonShape3D_03owx")

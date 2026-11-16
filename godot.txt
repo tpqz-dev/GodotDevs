@@ -1,0 +1,39 @@
+Godot
+
+Godot logiciel de création de jeu vidéo développé par des développeur Argentin
+2D/3D
+Pas mal de signification pour le nom (référence à En attendant Godot de Samuel Becket ?)
+
+Godot vient avec son propre language
+Mais il est aussi possible de développer en C# avec une version dédiée
+D'autres languages sont possible
+Plusieurs languages peuvent coexiter
+
+L'interface graphique :
+
+Excessivement simple et dépouillée au premier abord
+On arrive sur un file selector/Asset Store
+- File selector pour créer/gérer ses projets
+- AssetStore, récupérer des projets existants
+
+Godot : 
+interface générale
+scène 
+système de fichier 
+inspecteur/signaux
+configuration des touches
+
+extension possibles: 
+installation des plugins
+
+Plugins : 
+Godot Mcp
+characters 3d
+Plugins -->AssetStore
+
+AI
+Developpemnt Copilot
+Artcraft / Rebuild old games 
+
+
+
