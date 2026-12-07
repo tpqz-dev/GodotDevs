@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bl5yi7taptpar"]
+
+[ext_resource type="Shader" uid="uid://kys67h2vyku5" path="res://pulse.gdshader" id="1_qw0sq"]
+[ext_resource type="Texture2D" uid="uid://bmrkhgj62qrmu" path="res://icon.svg" id="1_rv82h"]
+[ext_resource type="Shader" uid="uid://c38o1vdjtyb0t" path="res://myshader.gdshader" id="1_vj8ik"]
+[ext_resource type="Shader" uid="uid://cmhj82y3f1d36" path="res://scanline.gdshader" id="4_73ohb"]
+[ext_resource type="Shader" uid="uid://eejw73v6w5yk" path="res://point.gdshader" id="4_xapc0"]
+[ext_resource type="Shader" uid="uid://ij1b2spt82mw" path="res://line.gdshader" id="5_5m86u"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rv82h"]
+shader = ExtResource("1_qw0sq")
+shader_parameter/vitesse = 1.205
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vj8ik"]
+shader = ExtResource("1_vj8ik")
+shader_parameter/amount = 2.0
+
+[sub_resource type="Animation" id="Animation_vj8ik"]
+length = 6.026
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Icon/Icon2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.13, 2.13, 3.11, 4.98, 4.99),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.5707964, 3.1415927, 4.712389, 6.195919, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_rv82h"]
+resource_name = "new_animation"
+length = 4.3999999999999995
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Icon/Icon2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0052359877, 6.283185307179586]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vj8ik"]
+_data = {
+&"RESET": SubResource("Animation_vj8ik"),
+&"new_animation": SubResource("Animation_rv82h")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qw0sq"]
+shader = ExtResource("4_xapc0")
+shader_parameter/point_color = Color(1, 0, 0, 1)
+shader_parameter/point_size = 2.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ycskn"]
+shader = ExtResource("5_5m86u")
+shader_parameter/line_color = Color(1, 0, 0, 1)
+shader_parameter/target_y = 20.0
+shader_parameter/thickness = 2.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5m86u"]
+shader = ExtResource("4_73ohb")
+shader_parameter/line_color = Color(1, 0, 0, 1)
+shader_parameter/thickness = 2.0
+shader_parameter/speed = 100.0
+
+[node name="Scn1" type="Node2D" unique_id=617640780]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=585663364]
+material = SubResource("ShaderMaterial_rv82h")
+position = Vector2(1, -1)
+texture = ExtResource("1_rv82h")
+
+[node name="Icon2" type="Sprite2D" parent="Icon" unique_id=1258352551]
+material = SubResource("ShaderMaterial_vj8ik")
+position = Vector2(-1.9999924, 4.9999924)
+scale = Vector2(0.4296875, 0.4296875)
+texture = ExtResource("1_rv82h")
+offset = Vector2(-1.5258789e-05, -337.45453)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=478535408]
+libraries/ = SubResource("AnimationLibrary_vj8ik")
+autoplay = &"new_animation"
+
+[node name="Label" type="Label" parent="." unique_id=1985671168]
+offset_left = -92.0
+offset_top = 182.0
+offset_right = -52.0
+offset_bottom = 205.0
+
+[node name="Icon2" type="Sprite2D" parent="." unique_id=1960839424]
+material = SubResource("ShaderMaterial_qw0sq")
+position = Vector2(377.00003, -158.00002)
+scale = Vector2(1.953125, 1.953125)
+texture = ExtResource("1_rv82h")
+
+[node name="Icon2" type="Sprite2D" parent="Icon2" unique_id=1421219490]
+material = SubResource("ShaderMaterial_ycskn")
+position = Vector2(365.00003, -97)
+scale = Vector2(1.953125, 1.953125)
+texture = ExtResource("1_rv82h")
+
+[node name="Icon" type="Sprite2D" parent="Icon2" unique_id=1410302119]
+position = Vector2(141.312, 139.264)
+scale = Vector2(0.7079997, 0.7079997)
+texture = ExtResource("1_rv82h")
+
+[node name="Icon3" type="Sprite2D" parent="." unique_id=1241316481]
+material = SubResource("ShaderMaterial_5m86u")
+position = Vector2(377, 91)
+texture = ExtResource("1_rv82h")
