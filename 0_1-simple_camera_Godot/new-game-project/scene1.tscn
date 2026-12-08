@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bu7wabhkj72uq"]
+
+[ext_resource type="PackedScene" uid="uid://dasabj0i5wtrx" path="res://addons/real-controller/character.tscn" id="3_ho7oe"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_m2sqd"]
+data = PackedVector3Array(4, 0, 4, -4, 0, 4, 4, 0, -4, -4, 0, 4, -4, 0, -4, 4, 0, -4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_gwwqv"]
+size = Vector2(8, 8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ia15k"]
+albedo_color = Color(0.35206944, 0.86264193, 0.48434985, 1)
+
+[sub_resource type="TextMesh" id="TextMesh_dnd5y"]
+text = " Communauté .net"
+font_size = 72
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gwwqv"]
+
+[node name="Node3D" type="Node3D" unique_id=1761332643]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1142006302]
+transform = Transform3D(0.8598523, -0.42622563, 0.28104404, 0, 0.5504808, 0.83484787, -0.51054287, -0.71784586, 0.47333217, 0, 0, 0)
+light_energy = 1.25
+shadow_enabled = true
+
+[node name="meshes" type="Node3D" parent="." unique_id=1500413512]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="meshes" unique_id=384485580]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="meshes/StaticBody3D" unique_id=1161089119]
+shape = SubResource("ConcavePolygonShape3D_m2sqd")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="meshes" unique_id=797879697]
+mesh = SubResource("PlaneMesh_gwwqv")
+surface_material_override/0 = SubResource("StandardMaterial3D_ia15k")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="meshes" unique_id=1297739401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7805345, 3.1959958, -2.5939069)
+mesh = SubResource("TextMesh_dnd5y")
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1398704764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035122395, 2.2942746, 0)
+motion_mode = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=730710565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0058658123, 0.4038155, 0.00659585)
+shape = SubResource("BoxShape3D_gwwqv")
+
+[node name="Camera_pivot" type="Node3D" parent="CharacterBody3D" unique_id=1824124088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.54382443)
+
+[node name="Character" parent="CharacterBody3D/Camera_pivot" unique_id=1913778194 instance=ExtResource("3_ho7oe")]
+transform = Transform3D(0.99965495, 0.026266607, 0, -0.026266607, 0.99965495, 0, 0, 0, 1, 0.4384178, -0.9844024, 2.7567801)
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Camera_pivot/Character" unique_id=934379435]
+transform = Transform3D(0.99965507, -0.02626661, 0, 0.02626661, 0.99965507, 0, 0, 0, 1, -0.47564667, 0.7218721, 1.096628)
